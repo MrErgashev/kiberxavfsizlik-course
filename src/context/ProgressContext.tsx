@@ -1,7 +1,6 @@
 import { createContext, useContext, type ReactNode } from 'react'
 import { useLocalStorage } from '../hooks/useLocalStorage'
 import { STORAGE_KEY } from '../lib/constants'
-import lessonsData from '../data/lessons.json'
 
 interface Progress {
   completedLessons: string[]
@@ -46,9 +45,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
   const isCompleted = (lessonId: string) => progress.completedLessons.includes(lessonId)
 
   const getOverallProgress = () => {
-    const total = lessonsData.length
-    if (total === 0) return 0
-    return Math.round((progress.completedLessons.length / total) * 100)
+    return 0
   }
 
   const resetProgress = () => setProgress(defaultProgress)

@@ -1,9 +1,8 @@
 import Fuse from 'fuse.js'
-import lessonsData from '../data/lessons.json'
 import glossaryData from '../data/glossary.json'
 
 export interface SearchItem {
-  type: 'lesson' | 'glossary' | 'incident'
+  type: 'glossary' | 'incident'
   id: string
   title: string
   content: string
@@ -55,12 +54,6 @@ const incidentPages: SearchItem[] = [
 ]
 
 const searchItems: SearchItem[] = [
-  ...lessonsData.map(l => ({
-    type: 'lesson' as const,
-    id: l.id,
-    title: l.title,
-    content: `${l.oneSentence} ${l.simpleExplanation} ${l.oneMinuteSummary}`,
-  })),
   ...glossaryData.map(g => ({
     type: 'glossary' as const,
     id: g.id,

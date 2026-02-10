@@ -1,31 +1,27 @@
 import { useSearchParams, Link } from 'react-router-dom'
 import { useMemo } from 'react'
-import { Search, BookOpen, FileText, AlertTriangle } from 'lucide-react'
+import { Search, BookOpen, AlertTriangle } from 'lucide-react'
 import { fuse } from '../../lib/search'
 import PageHeader from '../ui/PageHeader'
 import IconBadge from '../ui/IconBadge'
 
 const getLink = (type: string, id: string) => {
   if (type === 'incident') return id // id is the full path
-  if (type === 'lesson') return `/lesson/${id}`
   return '/glossary'
 }
 
 const getTypeLabel = (type: string) => {
   if (type === 'incident') return 'Real voqea'
-  if (type === 'lesson') return 'Dars'
   return "Lug'at"
 }
 
 const getIcon = (type: string) => {
   if (type === 'incident') return AlertTriangle
-  if (type === 'lesson') return FileText
   return BookOpen
 }
 
-const getColor = (type: string): 'blue' | 'green' | 'red' => {
+const getColor = (type: string): 'green' | 'red' => {
   if (type === 'incident') return 'red'
-  if (type === 'lesson') return 'blue'
   return 'green'
 }
 

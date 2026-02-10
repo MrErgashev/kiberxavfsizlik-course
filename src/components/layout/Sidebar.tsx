@@ -1,12 +1,6 @@
 import { NavLink } from 'react-router-dom'
-import { BookOpen, FlaskConical, ChevronDown, ChevronRight, CheckCircle2, Circle, Shield, AlertTriangle } from 'lucide-react'
+import { BookOpen, FlaskConical, ChevronDown, ChevronRight, Circle, Shield, AlertTriangle } from 'lucide-react'
 import { useState } from 'react'
-import sectionsData from '../../data/sections.json'
-import lessonsData from '../../data/lessons.json'
-import { useProgress } from '../../context/ProgressContext'
-import type { Lesson } from '../../types/lesson'
-
-const lessons = lessonsData as Lesson[]
 
 const incidentPages = [
   { path: '/incident-uz/overview', label: 'Voqea qisqacha' },
@@ -23,9 +17,7 @@ interface SidebarProps {
 }
 
 export default function Sidebar({ onNavigate }: SidebarProps) {
-  const { isCompleted } = useProgress()
   const [expanded, setExpanded] = useState<Record<string, boolean>>({
-    ...Object.fromEntries(sectionsData.map(s => [s.id, true])),
     'incident-uz': true,
   })
 
@@ -51,52 +43,8 @@ export default function Sidebar({ onNavigate }: SidebarProps) {
         </div>
       </div>
 
-      {/* Sections */}
-      <div className="py-2">
-        {sectionsData.map(section => (
-          <div key={section.id}>
-            <button
-              onClick={() => toggleSection(section.id)}
-              className="w-full flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-slate-400 uppercase tracking-wider hover:text-slate-300 transition-colors"
-            >
-              {expanded[section.id] ? <ChevronDown size={12} /> : <ChevronRight size={12} />}
-              {section.title}
-            </button>
-            {expanded[section.id] && (
-              <div>
-                {section.lessonIds.map(lid => {
-                  const lesson = lessons.find(l => l.id === lid)
-                  if (!lesson) return null
-                  const completed = isCompleted(lid)
-                  return (
-                    <NavLink
-                      key={lid}
-                      to={`/lesson/${lid}`}
-                      onClick={onNavigate}
-                      className={({ isActive }) =>
-                        `flex items-center gap-2.5 px-5 py-2 text-sm transition-all duration-150 border-l-[3px] ${
-                          isActive
-                            ? 'border-l-accent bg-accent/10 text-white font-medium'
-                            : 'border-l-transparent text-slate-400 hover:bg-white/[0.04] hover:text-slate-200'
-                        }`
-                      }
-                    >
-                      {completed
-                        ? <CheckCircle2 size={14} className="text-success shrink-0" />
-                        : <Circle size={14} className="text-slate-600 shrink-0" />
-                      }
-                      <span className="truncate">{lesson.slideNumber}. {lesson.title}</span>
-                    </NavLink>
-                  )
-                })}
-              </div>
-            )}
-          </div>
-        ))}
-      </div>
-
       {/* Incident section */}
-      <div className="border-t border-white/[0.06] py-2">
+      <div className="py-2">
         <button
           onClick={() => toggleSection('incident-uz')}
           className="w-full flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-red-400 uppercase tracking-wider hover:text-red-300 transition-colors"

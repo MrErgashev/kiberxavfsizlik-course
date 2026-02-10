@@ -2,7 +2,6 @@ import { HashRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { ThemeProvider } from './context/ThemeContext'
 import { ProgressProvider } from './context/ProgressContext'
 import AppLayout from './components/layout/AppLayout'
-import LessonPage from './components/lesson/LessonPage'
 import GlossaryPage from './components/glossary/GlossaryPage'
 import SearchResults from './components/search/SearchResults'
 import SimulationsPage from './components/simulations/SimulationsPage'
@@ -26,8 +25,7 @@ export default function App() {
         <HashRouter>
           <Routes>
             <Route element={<AppLayout />}>
-              <Route index element={<Navigate to="/lesson/lesson-01" replace />} />
-              <Route path="/lesson/:lessonId" element={<LessonPage />} />
+              <Route index element={<Navigate to="/incident-uz/overview" replace />} />
               <Route path="/glossary" element={<GlossaryPage />} />
               <Route path="/search" element={<SearchResults />} />
               <Route path="/simulations" element={<SimulationsPage />} />
@@ -43,7 +41,7 @@ export default function App() {
               <Route path="/incident-uz/sim-logs" element={<SimLogs />} />
               <Route path="/incident-uz/sim-export" element={<SimExport />} />
               <Route path="/incident-uz/quiz" element={<IncidentQuiz />} />
-              <Route path="*" element={<Navigate to="/lesson/lesson-01" replace />} />
+              <Route path="*" element={<Navigate to="/incident-uz/overview" replace />} />
             </Route>
           </Routes>
         </HashRouter>
