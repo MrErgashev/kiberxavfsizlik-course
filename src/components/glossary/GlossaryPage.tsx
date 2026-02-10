@@ -1,5 +1,4 @@
 import { useState, useMemo } from 'react'
-import { Link } from 'react-router-dom'
 import { BookOpen } from 'lucide-react'
 import glossaryData from '../../data/glossary.json'
 import type { GlossaryEntry } from '../../types/glossary'
@@ -85,20 +84,6 @@ export default function GlossaryPage() {
               <p><span className="font-semibold text-text-primary">Qachon ishlatiladi:</span> <span className="text-text-secondary">{entry.whenUsed}</span></p>
               <p><span className="font-semibold text-text-primary">Ehtiyot bo'ling:</span> <span className="text-text-secondary">{entry.pitfalls}</span></p>
             </div>
-            {entry.relatedLessonIds.length > 0 && (
-              <div className="mt-3 flex items-center gap-2 flex-wrap">
-                <span className="text-xs text-text-muted">Bog'liq darslar:</span>
-                {entry.relatedLessonIds.map(lid => (
-                  <Link
-                    key={lid}
-                    to={`/lesson/${lid}`}
-                    className="text-xs bg-accent/10 text-accent px-2 py-0.5 rounded-lg hover:bg-accent/20 transition-colors"
-                  >
-                    {lid}
-                  </Link>
-                ))}
-              </div>
-            )}
           </div>
         ))}
       </div>
