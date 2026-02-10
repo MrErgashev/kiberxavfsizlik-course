@@ -8,14 +8,35 @@ interface GlassCardProps {
   as?: ElementType
 }
 
-const variantBorders: Record<string, string> = {
-  default: '',
-  accent: 'border-l-2 border-l-accent',
-  success: 'border-l-2 border-l-success',
-  warning: 'border-l-2 border-l-warning',
-  danger: 'border-l-2 border-l-danger',
-  info: 'border-l-2 border-l-info',
-  purple: 'border-l-2 border-l-purple',
+const variantStyles: Record<string, { border: string; glow: string }> = {
+  default: {
+    border: '',
+    glow: '',
+  },
+  accent: {
+    border: 'border-l-2 border-l-accent',
+    glow: 'shadow-[0_0_20px_var(--accent-glow)]',
+  },
+  success: {
+    border: 'border-l-2 border-l-success',
+    glow: 'shadow-[0_0_20px_var(--success-muted)]',
+  },
+  warning: {
+    border: 'border-l-2 border-l-warning',
+    glow: 'shadow-[0_0_20px_var(--warning-muted)]',
+  },
+  danger: {
+    border: 'border-l-2 border-l-danger',
+    glow: 'shadow-[0_0_20px_var(--danger-muted)]',
+  },
+  info: {
+    border: 'border-l-2 border-l-info',
+    glow: 'shadow-[0_0_20px_var(--info-muted)]',
+  },
+  purple: {
+    border: 'border-l-2 border-l-purple',
+    glow: 'shadow-[0_0_20px_var(--purple-muted)]',
+  },
 }
 
 export default function GlassCard({
@@ -25,17 +46,21 @@ export default function GlassCard({
   hover = false,
   as: Component = 'div',
 }: GlassCardProps) {
+  const v = variantStyles[variant]
+
   return (
     <Component
       className={`
-        bg-glass-bg border border-glass-border rounded-2xl p-5
-        shadow-[0_8px_32px_rgba(0,0,0,0.08)]
-        ${variantBorders[variant]}
-        ${hover ? 'transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_40px_rgba(0,0,0,0.14)] hover:border-glass-border-hover' : ''}
+        glass-card rounded-2xl p-5 relative overflow-hidden
+        ${v.border}
+        ${variant !== 'default' ? v.glow : ''}
+        ${hover ? 'transition-all duration-300 hover:-translate-y-1 glass-card-hover cursor-pointer' : 'transition-all duration-300'}
         ${className}
       `.trim()}
     >
-      {children}
+      {/* Inner highlight gradient */}
+      <div className="absolute inset-0 bg-gradient-to-br from-glass-highlight to-transparent rounded-2xl pointer-events-none" />
+      <div className="relative z-10">{children}</div>
     </Component>
   )
 }

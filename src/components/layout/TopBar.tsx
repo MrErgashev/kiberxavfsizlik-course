@@ -23,10 +23,10 @@ export default function TopBar({ onMenuToggle }: TopBarProps) {
   }
 
   return (
-    <header className="bg-glass-bg backdrop-blur-xl border-b border-glass-border px-4 py-3 flex items-center gap-4">
+    <header className="glass-strong border-b border-glass-border px-4 py-3 flex items-center gap-4">
       <button
         onClick={onMenuToggle}
-        className="md:hidden p-2 rounded-xl text-text-muted hover:text-text-primary hover:bg-surface-hover transition-colors"
+        className="md:hidden p-2 rounded-xl text-text-muted hover:text-text-primary hover:bg-glass-bg transition-all duration-200"
         aria-label="Menu"
       >
         <Menu size={20} />
@@ -44,7 +44,12 @@ export default function TopBar({ onMenuToggle }: TopBarProps) {
         <ProgressRing progress={progress} />
         <button
           onClick={resetProgress}
-          className="p-2 rounded-xl text-text-muted hover:text-text-primary hover:bg-surface-hover transition-colors"
+          className="
+            p-2 rounded-xl
+            text-text-muted hover:text-text-primary
+            hover:bg-glass-bg
+            transition-all duration-200
+          "
           title="Progressni qaytarish"
         >
           <RotateCcw size={14} />
