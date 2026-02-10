@@ -1,5 +1,5 @@
 import { useParams, Link } from 'react-router-dom'
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { ChevronLeft, ChevronRight, BookOpen, FlaskConical } from 'lucide-react'
 import lessonsData from '../../data/lessons.json'
 import type { Lesson } from '../../types/lesson'
 import OneSentenceSummary from './OneSentenceSummary'
@@ -8,6 +8,7 @@ import TermsSection from './TermsSection'
 import RealLifeScenario from './RealLifeScenario'
 import MiniQuiz from './MiniQuiz'
 import OneMinuteSummary from './OneMinuteSummary'
+import IconBadge from '../ui/IconBadge'
 
 const lessons = lessonsData as Lesson[]
 
@@ -19,9 +20,9 @@ export default function LessonPage() {
   if (!lesson) {
     return (
       <div className="text-center py-12">
-        <h2 className="text-xl font-semibold text-slate-800">Dars topilmadi</h2>
-        <p className="text-slate-500 mt-2">Bu dars mavjud emas.</p>
-        <Link to="/lesson/lesson-01" className="text-primary-light hover:underline mt-4 inline-block">
+        <h2 className="text-xl font-semibold text-text-primary">Dars topilmadi</h2>
+        <p className="text-text-muted mt-2">Bu dars mavjud emas.</p>
+        <Link to="/lesson/lesson-01" className="text-accent-hover hover:text-accent mt-4 inline-block transition-colors">
           Birinchi darsga qaytish
         </Link>
       </div>
@@ -33,9 +34,13 @@ export default function LessonPage() {
 
   return (
     <div className="space-y-6">
-      <div>
-        <p className="text-sm text-slate-500">Dars {lesson.slideNumber} / {lessons.length}</p>
-        <h1 className="text-2xl font-bold text-slate-900 mt-1">{lesson.title}</h1>
+      {/* Lesson header */}
+      <div className="flex items-center gap-4">
+        <IconBadge icon={BookOpen} size="lg" color="blue" />
+        <div>
+          <p className="text-sm text-text-muted">Dars {lesson.slideNumber} / {lessons.length}</p>
+          <h1 className="text-2xl font-bold text-text-primary tracking-tight">{lesson.title}</h1>
+        </div>
       </div>
 
       <OneSentenceSummary text={lesson.oneSentence} />
@@ -46,34 +51,41 @@ export default function LessonPage() {
       <OneMinuteSummary text={lesson.oneMinuteSummary} />
 
       {lesson.simulationId && (
-        <div className="bg-purple-50 border border-purple-200 rounded-xl p-4">
-          <p className="text-sm text-purple-700 font-medium">Bu darsda simulyatsiya mavjud:</p>
-          <Link
-            to={`/simulations/${lesson.simulationId}`}
-            className="text-purple-600 hover:underline text-sm font-semibold mt-1 inline-block"
-          >
-            Simulyatsiyani boshlash →
-          </Link>
+        <div className="bg-purple-muted border border-purple/20 rounded-2xl p-5 transition-all duration-200 hover:border-purple/40">
+          <div className="flex items-center gap-3">
+            <IconBadge icon={FlaskConical} size="sm" color="purple" />
+            <div>
+              <p className="text-sm text-text-secondary font-medium">Bu darsda simulyatsiya mavjud:</p>
+              <Link
+                to={`/simulations/${lesson.simulationId}`}
+                className="text-purple text-sm font-semibold mt-1 inline-block hover:brightness-125 transition-all"
+              >
+                Simulyatsiyani boshlash &rarr;
+              </Link>
+            </div>
+          </div>
         </div>
       )}
 
       {/* Navigation */}
-      <div className="flex justify-between items-center pt-4 border-t border-slate-200">
+      <div className="flex justify-between items-center pt-4 border-t border-glass-border">
         {prevLesson ? (
           <Link
             to={`/lesson/${prevLesson.id}`}
-            className="flex items-center gap-1 text-sm text-primary-light hover:underline"
+            className="flex items-center gap-2 px-4 py-2 text-sm text-text-secondary bg-glass-bg border border-glass-border rounded-xl hover:border-glass-border-hover hover:text-text-primary transition-all duration-200"
           >
             <ChevronLeft size={16} />
-            {prevLesson.title}
+            <span className="hidden sm:inline truncate max-w-[200px]">{prevLesson.title}</span>
+            <span className="sm:hidden">Oldingi</span>
           </Link>
         ) : <div />}
         {nextLesson ? (
           <Link
             to={`/lesson/${nextLesson.id}`}
-            className="flex items-center gap-1 text-sm text-primary-light hover:underline"
+            className="flex items-center gap-2 px-4 py-2 text-sm text-white bg-accent rounded-xl hover:bg-accent-hover hover:shadow-[0_0_20px_var(--accent-glow)] transition-all duration-200"
           >
-            {nextLesson.title}
+            <span className="hidden sm:inline truncate max-w-[200px]">{nextLesson.title}</span>
+            <span className="sm:hidden">Keyingi</span>
             <ChevronRight size={16} />
           </Link>
         ) : <div />}

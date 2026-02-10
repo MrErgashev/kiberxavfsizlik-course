@@ -1,8 +1,10 @@
 import { useState, useMemo } from 'react'
 import { Link } from 'react-router-dom'
-import { BookOpen, Search } from 'lucide-react'
+import { BookOpen } from 'lucide-react'
 import glossaryData from '../../data/glossary.json'
 import type { GlossaryEntry } from '../../types/glossary'
+import PageHeader from '../ui/PageHeader'
+import SearchInput from '../ui/SearchInput'
 
 const entries = glossaryData as GlossaryEntry[]
 const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')
@@ -28,32 +30,28 @@ export default function GlossaryPage() {
 
   return (
     <div className="space-y-6">
-      <div>
-        <div className="flex items-center gap-2 mb-1">
-          <BookOpen size={24} className="text-primary" />
-          <h1 className="text-2xl font-bold text-slate-900">Glossary (Lug'at)</h1>
-        </div>
-        <p className="text-sm text-slate-500">Barcha kiberxavfsizlik atamalari bir joyda</p>
-      </div>
+      <PageHeader
+        icon={BookOpen}
+        iconColor="green"
+        title="Glossary (Lug'at)"
+        subtitle="Barcha kiberxavfsizlik atamalari bir joyda"
+      />
 
       {/* Search */}
-      <div className="relative">
-        <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
-        <input
-          type="text"
-          value={search}
-          onChange={e => { setSearch(e.target.value); setActiveLetter(null) }}
-          placeholder="Termin qidiring..."
-          className="w-full pl-9 pr-4 py-2 text-sm border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-light"
-        />
-      </div>
+      <SearchInput
+        value={search}
+        onChange={val => { setSearch(val); setActiveLetter(null) }}
+        placeholder="Termin qidiring..."
+      />
 
       {/* Alphabet filter */}
       <div className="flex flex-wrap gap-1">
         <button
           onClick={() => setActiveLetter(null)}
-          className={`px-2 py-1 text-xs rounded font-medium transition-colors ${
-            !activeLetter ? 'bg-primary text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+          className={`px-2.5 py-1 text-xs rounded-lg font-medium transition-all duration-200 ${
+            !activeLetter
+              ? 'bg-accent text-white shadow-[0_0_12px_var(--accent-glow)]'
+              : 'bg-glass-bg border border-glass-border text-text-secondary hover:border-glass-border-hover hover:text-text-primary'
           }`}
         >
           Hammasi
@@ -62,8 +60,10 @@ export default function GlossaryPage() {
           <button
             key={letter}
             onClick={() => { setActiveLetter(letter === activeLetter ? null : letter); setSearch('') }}
-            className={`px-2 py-1 text-xs rounded font-medium transition-colors ${
-              activeLetter === letter ? 'bg-primary text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+            className={`px-2.5 py-1 text-xs rounded-lg font-medium transition-all duration-200 ${
+              activeLetter === letter
+                ? 'bg-accent text-white shadow-[0_0_12px_var(--accent-glow)]'
+                : 'bg-glass-bg border border-glass-border text-text-secondary hover:border-glass-border-hover hover:text-text-primary'
             }`}
           >
             {letter}
@@ -74,25 +74,25 @@ export default function GlossaryPage() {
       {/* Entries */}
       <div className="space-y-4">
         {filtered.length === 0 && (
-          <p className="text-sm text-slate-500 text-center py-8">Hech narsa topilmadi</p>
+          <p className="text-sm text-text-muted text-center py-8">Hech narsa topilmadi</p>
         )}
         {filtered.map(entry => (
-          <div key={entry.id} className="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 className="font-mono text-lg font-bold text-primary">{entry.term}</h3>
-            <p className="text-slate-700 mt-2">{entry.uzbekDefinition}</p>
+          <div key={entry.id} className="bg-glass-bg border border-glass-border rounded-2xl p-5 transition-all duration-200 hover:border-glass-border-hover hover:-translate-y-0.5">
+            <h3 className="font-mono text-lg font-bold text-accent">{entry.term}</h3>
+            <p className="text-text-secondary mt-2">{entry.uzbekDefinition}</p>
             <div className="mt-3 grid gap-2 text-sm">
-              <p><span className="font-semibold text-slate-600">Analogiya:</span> {entry.analogy}</p>
-              <p><span className="font-semibold text-slate-600">Qachon ishlatiladi:</span> {entry.whenUsed}</p>
-              <p><span className="font-semibold text-slate-600">Ehtiyot bo'ling:</span> {entry.pitfalls}</p>
+              <p><span className="font-semibold text-text-primary">Analogiya:</span> <span className="text-text-secondary">{entry.analogy}</span></p>
+              <p><span className="font-semibold text-text-primary">Qachon ishlatiladi:</span> <span className="text-text-secondary">{entry.whenUsed}</span></p>
+              <p><span className="font-semibold text-text-primary">Ehtiyot bo'ling:</span> <span className="text-text-secondary">{entry.pitfalls}</span></p>
             </div>
             {entry.relatedLessonIds.length > 0 && (
               <div className="mt-3 flex items-center gap-2 flex-wrap">
-                <span className="text-xs text-slate-500">Bog'liq darslar:</span>
+                <span className="text-xs text-text-muted">Bog'liq darslar:</span>
                 {entry.relatedLessonIds.map(lid => (
                   <Link
                     key={lid}
                     to={`/lesson/${lid}`}
-                    className="text-xs bg-blue-50 text-primary-light px-2 py-0.5 rounded hover:underline"
+                    className="text-xs bg-accent/10 text-accent px-2 py-0.5 rounded-lg hover:bg-accent/20 transition-colors"
                   >
                     {lid}
                   </Link>

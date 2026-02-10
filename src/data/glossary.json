@@ -1,29 +1,319 @@
 [
   {
+    "id": "glossary-access-control",
+    "term": "Access control",
+    "uzbekDefinition": "Kim nimaga kira olishini boshqarish.",
+    "analogy": "Kirish nazorati tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+    "pitfalls": "\"access control\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-05",
+      "lesson-13",
+      "lesson-25",
+      "lesson-26",
+      "lesson-27"
+    ]
+  },
+  {
+    "id": "glossary-audit-log",
+    "term": "Audit log",
+    "uzbekDefinition": "Barcha harakatlarning qayd etilgan yozuvi.",
+    "analogy": "Audit jurnali tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa INTERAKTIV mavzusida ishlatiladi.",
+    "pitfalls": "\"audit log\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-26",
+      "lesson-29"
+    ]
+  },
+  {
+    "id": "glossary-cia-triad",
+    "term": "Cia triad",
+    "uzbekDefinition": "Maxfiylik, butunlik, mavjudlik - xavfsizlikning 3 asosi.",
+    "analogy": "CIA uchburchagi tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa MAQSADLAR mavzusida ishlatiladi.",
+    "pitfalls": "\"cia triad\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-03",
+      "lesson-04",
+      "lesson-05",
+      "lesson-30"
+    ]
+  },
+  {
     "id": "glossary-cybersecurity",
     "term": "Cybersecurity",
-    "uzbekDefinition": "Kompyuter tizimlari, tarmoqlar va ma'lumotlarni ruxsatsiz kirishdan, hujumlardan va zararlardan himoya qilish fani va amaliyoti.",
-    "analogy": "Xuddi uyingizning qulfi, devorlar va kuzatuv kameralari kabi — kiberxavfsizlik sizning raqamli mulkingizni himoya qiladi.",
-    "whenUsed": "Har qanday kompyuter tizimi, veb-sayt yoki mobil ilova yaratishda kiberxavfsizlik choralari qo'llaniladi.",
-    "pitfalls": "Kiberxavfsizlik faqat texnik muammo emas — inson omili ham juda muhim. Eng kuchli himoya ham xodim xatosi tufayli buzilishi mumkin.",
-    "relatedLessonIds": ["lesson-01"]
+    "uzbekDefinition": "Kompyuter tizimlari va ma'lumotlarni himoya qilish.",
+    "analogy": "Kiberxavfsizlik tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa XULOSA mavzusida ishlatiladi.",
+    "pitfalls": "\"cybersecurity\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-30"
+    ]
+  },
+  {
+    "id": "glossary-ddos",
+    "term": "Ddos",
+    "uzbekDefinition": "Tizimni ortiqcha so'rovlar bilan to'xtatish hujumi.",
+    "analogy": "DDoS hujumi tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa QONUN VA ETIKA mavzusida ishlatiladi.",
+    "pitfalls": "\"ddos\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-19"
+    ]
+  },
+  {
+    "id": "glossary-encryption",
+    "term": "Encryption",
+    "uzbekDefinition": "Ma'lumotlarni o'qib bo'lmaydigan shaklga o'tkazish.",
+    "analogy": "Shifrlash tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+    "pitfalls": "\"encryption\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-13",
+      "lesson-25",
+      "lesson-29"
+    ]
+  },
+  {
+    "id": "glossary-firewall",
+    "term": "Firewall",
+    "uzbekDefinition": "Tarmoq trafikini filtrlash tizimi.",
+    "analogy": "Xavfsizlik devori tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa QUIZ JAVOBI mavzusida ishlatiladi.",
+    "pitfalls": "\"firewall\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-09",
+      "lesson-12",
+      "lesson-13",
+      "lesson-17",
+      "lesson-18"
+    ]
+  },
+  {
+    "id": "glossary-ids",
+    "term": "Ids",
+    "uzbekDefinition": "Tarmoqdagi shubhali faoliyatni aniqlash.",
+    "analogy": "Hujumni aniqlash tizimi tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+    "pitfalls": "\"ids\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-13"
+    ]
+  },
+  {
+    "id": "glossary-incident-response",
+    "term": "Incident response",
+    "uzbekDefinition": "Xavfsizlik hodisasiga tizimli javob berish jarayoni.",
+    "analogy": "Hodisaga javob berish tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa MAQSADLAR mavzusida ishlatiladi.",
+    "pitfalls": "\"incident response\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-03",
+      "lesson-04",
+      "lesson-13",
+      "lesson-16",
+      "lesson-27",
+      "lesson-28",
+      "lesson-30"
+    ]
+  },
+  {
+    "id": "glossary-ips",
+    "term": "Ips",
+    "uzbekDefinition": "Aniqlangan hujumlarni avtomatik bloklash.",
+    "analogy": "Hujumni oldini olish tizimi tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+    "pitfalls": "\"ips\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-13"
+    ]
+  },
+  {
+    "id": "glossary-malware",
+    "term": "Malware",
+    "uzbekDefinition": "Kompyuterga zarar yetkazuvchi dasturiy ta'minot.",
+    "analogy": "Zararli dastur tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa HUJUMLARGA JAVOB BERISH mavzusida ishlatiladi.",
+    "pitfalls": "\"malware\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-16",
+      "lesson-19"
+    ]
+  },
+  {
+    "id": "glossary-mfa",
+    "term": "Mfa",
+    "uzbekDefinition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+    "analogy": "Ko'p omilli tasdiqlash tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+    "pitfalls": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-05",
+      "lesson-10",
+      "lesson-12",
+      "lesson-13",
+      "lesson-14",
+      "lesson-15",
+      "lesson-20",
+      "lesson-21",
+      "lesson-25",
+      "lesson-26",
+      "lesson-27",
+      "lesson-29"
+    ]
+  },
+  {
+    "id": "glossary-patch",
+    "term": "Patch",
+    "uzbekDefinition": "Dasturiy ta'minotdagi xatoni tuzatish.",
+    "analogy": "Yangilanish (yamoq) tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+    "pitfalls": "\"patch\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-12",
+      "lesson-13",
+      "lesson-27"
+    ]
   },
   {
     "id": "glossary-phishing",
     "term": "Phishing",
-    "uzbekDefinition": "Soxta xabarlar (email, SMS, ijtimoiy tarmoq xabarlari) orqali foydalanuvchining shaxsiy ma'lumotlarini o'g'irlashga qaratilgan firibgarlik usuli.",
-    "analogy": "Baliqchining ilgagiga o'xshaydi — firibgar soxta 'em' (masalan, 'siz yutdingiz!') bilan sizni 'ilgakka ilintirishga' harakat qiladi.",
-    "whenUsed": "Eng ko'p tarqalgan kiberhujum turi. Har kuni millionlab fishing xabarlari yuboriladi.",
-    "pitfalls": "Fishing xabarlari tobora professional ko'rinishga ega bo'lmoqda. Hatto tajribali foydalanuvchilar ham aldanishi mumkin.",
-    "relatedLessonIds": ["lesson-02"]
+    "uzbekDefinition": "Soxta xabarlar orqali ma'lumot o'g'irlash.",
+    "analogy": "Fishing (firibgarlik) tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa INTERAKTIV mavzusida ishlatiladi.",
+    "pitfalls": "\"phishing\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-10",
+      "lesson-19",
+      "lesson-27"
+    ]
+  },
+  {
+    "id": "glossary-ransomware",
+    "term": "Ransomware",
+    "uzbekDefinition": "Ma'lumotlarni shifrllab, pul talab qiluvchi virus.",
+    "analogy": "Fidye dasturi tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa REJA mavzusida ishlatiladi.",
+    "pitfalls": "\"ransomware\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-04",
+      "lesson-23",
+      "lesson-24"
+    ]
+  },
+  {
+    "id": "glossary-rbac",
+    "term": "Rbac",
+    "uzbekDefinition": "Foydalanuvchilarga rol bo'yicha ruxsat berish.",
+    "analogy": "Rolga asoslangan kirish nazorati tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa INTERAKTIV mavzusida ishlatiladi.",
+    "pitfalls": "\"rbac\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-26",
+      "lesson-27",
+      "lesson-29"
+    ]
+  },
+  {
+    "id": "glossary-risk",
+    "term": "Risk",
+    "uzbekDefinition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+    "analogy": "Xavf (risk) tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa Kiberxavfsizlik mavzusida ishlatiladi.",
+    "pitfalls": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-01",
+      "lesson-03",
+      "lesson-04",
+      "lesson-06",
+      "lesson-07",
+      "lesson-08",
+      "lesson-09",
+      "lesson-10",
+      "lesson-11",
+      "lesson-12",
+      "lesson-28",
+      "lesson-30"
+    ]
+  },
+  {
+    "id": "glossary-siem",
+    "term": "Siem",
+    "uzbekDefinition": "Xavfsizlik hodisalarini markazlashtirilgan monitoring.",
+    "analogy": "SIEM tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa QUIZ JAVOBI mavzusida ishlatiladi.",
+    "pitfalls": "\"siem\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-09",
+      "lesson-13",
+      "lesson-15",
+      "lesson-16",
+      "lesson-17",
+      "lesson-28"
+    ]
   },
   {
     "id": "glossary-threat",
     "term": "Threat",
-    "uzbekDefinition": "Tizim yoki ma'lumotlarga zarar yetkazishi mumkin bo'lgan har qanday potensial xavf yoki omil.",
-    "analogy": "Ob-havo prognozidagi bo'ron ogohlantirishiga o'xshaydi — hali sodir bo'lmagan, lekin ehtiyot bo'lish kerak bo'lgan xavf.",
-    "whenUsed": "Risk tahlili va xavfsizlik rejalashtirish jarayonlarida tahdidlarni aniqlash va baholash muhim.",
-    "pitfalls": "Tahdid va zaiflik (vulnerability) farqini tushunish muhim. Tahdid — tashqi xavf, zaiflik — tizimdagi muammo.",
-    "relatedLessonIds": ["lesson-02"]
+    "uzbekDefinition": "Potensial xavf yoki zarar manbayi.",
+    "analogy": "Tahdid tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa REJA mavzusida ishlatiladi.",
+    "pitfalls": "\"threat\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-04",
+      "lesson-06",
+      "lesson-28"
+    ]
+  },
+  {
+    "id": "glossary-vpn",
+    "term": "Vpn",
+    "uzbekDefinition": "Internet ulanishni shifrlash texnologiyasi.",
+    "analogy": "VPN (Virtual shaxsiy tarmoq) tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa STRATEGIYA mavzusida ishlatiladi.",
+    "pitfalls": "\"vpn\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-27"
+    ]
+  },
+  {
+    "id": "glossary-vulnerability",
+    "term": "Vulnerability",
+    "uzbekDefinition": "Tizimdagi xavfsizlik kamchiligi.",
+    "analogy": "Zaiflik tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa REJA mavzusida ishlatiladi.",
+    "pitfalls": "\"vulnerability\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-04",
+      "lesson-06",
+      "lesson-28"
+    ]
+  },
+  {
+    "id": "glossary-waf",
+    "term": "Waf",
+    "uzbekDefinition": "Veb ilovalarni hujumlardan himoyalash devori.",
+    "analogy": "Web Application Firewall tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa QUIZ JAVOBI mavzusida ishlatiladi.",
+    "pitfalls": "\"waf\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-09",
+      "lesson-18",
+      "lesson-26"
+    ]
+  },
+  {
+    "id": "glossary-zero-trust",
+    "term": "Zero trust",
+    "uzbekDefinition": "Hech kimga va hech narsaga ishonmaslik xavfsizlik modeli.",
+    "analogy": "Nol ishonch tushunchasi kundalik hayotda ham uchraydi.",
+    "whenUsed": "Kiberxavfsizlik sohasida, ayniqsa REJA mavzusida ishlatiladi.",
+    "pitfalls": "\"zero trust\" atamasini noto'g'ri tushunish keng tarqalgan xato.",
+    "relatedLessonIds": [
+      "lesson-04",
+      "lesson-25",
+      "lesson-26"
+    ]
   }
 ]

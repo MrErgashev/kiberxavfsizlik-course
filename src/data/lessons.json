@@ -3,72 +3,1774 @@
     "id": "lesson-01",
     "slideNumber": 1,
     "sectionId": "section-1",
-    "title": "Kiberxavfsizlik nima?",
-    "oneSentence": "Kiberxavfsizlik — bu kompyuter tizimlari, tarmoqlar va ma'lumotlarni ruxsatsiz kirishdan himoya qilish.",
-    "simpleExplanation": "Kiberxavfsizlik — bu sizning raqamli hayotingizni himoya qilish san'ati. Xuddi uyingiz eshigini qulflaganingizdek, kiberxavfsizlik ham sizning kompyuteringiz, telefoningiz va internetdagi ma'lumotlaringizni yomon niyatli odamlardan himoya qiladi.",
+    "title": "Kiberxavfsizlik",
+    "oneSentence": "— Xarita",
+    "simpleExplanation": "— Xarita\n\nAsosiy tushunchalar, risklarni boshqarish,\n\nhimoya strategiyalari va amaliy qoidalari\n\nDasturiy injiniring 2-kurs\n\n2026",
+    "terms": [
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: Kiberxavfsizlik mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz kiberxavfsizlik bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q1-1",
+        "question": "\"Kiberxavfsizlik\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q1-1-a",
+            "text": "— Xarita",
+            "isCorrect": true
+          },
+          {
+            "id": "q1-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q1-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: — Xarita. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: Kiberxavfsizlik. — Xarita. Asosiy tushunchalar, risklarni boshqarish,"
+  },
+  {
+    "id": "lesson-02",
+    "slideNumber": 2,
+    "sectionId": "section-1",
+    "title": "STORY HOOK",
+    "oneSentence": "1 daqiqada breach",
+    "simpleExplanation": "1 daqiqada breach\n\n02:13.Universitet test platformasida admin hisobidan g'alati kirishlar qayd etildi.\n\n02:16 da 1842 ta foydalanuvchi ma'lumoti export qilindi. Barchasi 3 daqiqa ichida.\n\nTezlik\n\nHujum 3 daqiqa ichida amalga oshirildi\n\nAniqlash\n\nHujum 48 soatdan keyin aniqlangan\n\nOqibat\n\nGDPR buzilganligi uchun 50,000€ jarima\n\nAHA! MOMENT\n\n\"Kiberxavfsizlik — bu faqat texnik muammo emas,biznes davomiyligimasalasi.\"\n\n3 daqiqa\n\nHujum vaqti\n\n48 soat\n\nAniqlash vaqti",
+    "terms": [],
+    "realLifeScenario": "Tasavvur qiling: siz story hook bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q2-1",
+        "question": "\"STORY HOOK\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q2-1-a",
+            "text": "1 daqiqada breach",
+            "isCorrect": true
+          },
+          {
+            "id": "q2-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q2-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: 1 daqiqada breach. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: STORY HOOK. 1 daqiqada breach. 02:13.Universitet test platformasida admin hisobidan g'alati kirishlar qayd etildi."
+  },
+  {
+    "id": "lesson-03",
+    "slideNumber": 3,
+    "sectionId": "section-1",
+    "title": "MAQSADLAR",
+    "oneSentence": "Ushbu kursdan nima olasiz?",
+    "simpleExplanation": "Ushbu kursdan nima olasiz?\n\nTushunish\n\nCIA triada, risk formulasi, incident response lifecycle kabi asosiy tushunchalarni tushunasiz\n\nEslab qolish\n\nVizual diagrammalar va case-study'lar orqali muhim qoidalarni uzoq muddatga eslab qolasiz\n\nAmalda qo'llash\n\nRisk baholash, log tahlili, himoya choralari rejalashtirishni o'z loyihalaringizda qo'llaysiz\n\n30 ta slayd\n\n2 ta case-study\n\n3 ta quiz\n\n1 ta mini-lab",
+    "terms": [
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: MAQSADLAR mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-cia-triad",
+        "english": "Cia triad",
+        "uzbek": "CIA uchburchagi",
+        "definition": "Maxfiylik, butunlik, mavjudlik - xavfsizlikning 3 asosi.",
+        "lifeExample": "Bu tushuncha amalda: MAQSADLAR mavzusida ishlatiladi.",
+        "commonMistake": "\"cia triad\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-incident-response",
+        "english": "Incident response",
+        "uzbek": "Hodisaga javob berish",
+        "definition": "Xavfsizlik hodisasiga tizimli javob berish jarayoni.",
+        "lifeExample": "Bu tushuncha amalda: MAQSADLAR mavzusida ishlatiladi.",
+        "commonMistake": "\"incident response\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz maqsadlar bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q3-1",
+        "question": "\"MAQSADLAR\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q3-1-a",
+            "text": "Ushbu kursdan nima olasiz?",
+            "isCorrect": true
+          },
+          {
+            "id": "q3-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q3-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Ushbu kursdan nima olasiz?. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: MAQSADLAR. Ushbu kursdan nima olasiz?. Tushunish"
+  },
+  {
+    "id": "lesson-04",
+    "slideNumber": 4,
+    "sectionId": "section-1",
+    "title": "REJA",
+    "oneSentence": "4 asosiy blok",
+    "simpleExplanation": "4 asosiy blok\n\n1\n\nAsosiy tushunchalar\n\n• CIA triada\n\n• Asset, Threat, Vulnerability\n\n• Risk = L × I formulasi\n\n• Risk matrix 3×3\n\n• Risk response strategiyalari\n\nSlaydlar: 5-13\n\n2\n\nHujumlar va javob berish\n\n• Case-study #1: Login hujumi\n\n• Incident response lifecycle\n\n• Case-study #2: Ransomware\n\n• Security controls\n\n• Forensics asoslari\n\nSlaydlar: 14-24\n\n3\n\nQonun va etika\n\n• Kiberjinoyatlar\n\n• Kiberqonunlar\n\n• Professional etika\n\n• Chain of custody\n\n• Digital forensics\n\nSlaydlar: 19-22\n\n4\n\nArxitektura va strategiya\n\n• Zero Trust arxitekturasi\n\n• Security policy\n\n• Secure SDLC\n\n• Architecture challenge\n\n• Mini-lab\n\nSlaydlar: 25-30",
+    "terms": [
+      {
+        "id": "term-vulnerability",
+        "english": "Vulnerability",
+        "uzbek": "Zaiflik",
+        "definition": "Tizimdagi xavfsizlik kamchiligi.",
+        "lifeExample": "Bu tushuncha amalda: REJA mavzusida ishlatiladi.",
+        "commonMistake": "\"vulnerability\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-threat",
+        "english": "Threat",
+        "uzbek": "Tahdid",
+        "definition": "Potensial xavf yoki zarar manbayi.",
+        "lifeExample": "Bu tushuncha amalda: REJA mavzusida ishlatiladi.",
+        "commonMistake": "\"threat\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: REJA mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-ransomware",
+        "english": "Ransomware",
+        "uzbek": "Fidye dasturi",
+        "definition": "Ma'lumotlarni shifrllab, pul talab qiluvchi virus.",
+        "lifeExample": "Bu tushuncha amalda: REJA mavzusida ishlatiladi.",
+        "commonMistake": "\"ransomware\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-cia-triad",
+        "english": "Cia triad",
+        "uzbek": "CIA uchburchagi",
+        "definition": "Maxfiylik, butunlik, mavjudlik - xavfsizlikning 3 asosi.",
+        "lifeExample": "Bu tushuncha amalda: REJA mavzusida ishlatiladi.",
+        "commonMistake": "\"cia triad\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-zero-trust",
+        "english": "Zero trust",
+        "uzbek": "Nol ishonch",
+        "definition": "Hech kimga va hech narsaga ishonmaslik xavfsizlik modeli.",
+        "lifeExample": "Bu tushuncha amalda: REJA mavzusida ishlatiladi.",
+        "commonMistake": "\"zero trust\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-incident-response",
+        "english": "Incident response",
+        "uzbek": "Hodisaga javob berish",
+        "definition": "Xavfsizlik hodisasiga tizimli javob berish jarayoni.",
+        "lifeExample": "Bu tushuncha amalda: REJA mavzusida ishlatiladi.",
+        "commonMistake": "\"incident response\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz reja bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q4-1",
+        "question": "\"REJA\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q4-1-a",
+            "text": "4 asosiy blok",
+            "isCorrect": true
+          },
+          {
+            "id": "q4-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q4-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: 4 asosiy blok. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: REJA. 4 asosiy blok. 1"
+  },
+  {
+    "id": "lesson-05",
+    "slideNumber": 5,
+    "sectionId": "section-1",
+    "title": "ASOSIY TUSHUNCHALAR",
+    "oneSentence": "CIA Triada",
+    "simpleExplanation": "CIA Triada\n\nKiberxavfsizlikning uchta ustuni\n\nConfidentiality\n\nMa'lumot faqat vakolatli shaxslar uchun ochiq. Shifrlash, access control, MFA orqali ta'minlanadi.\n\nIntegrity\n\nMa'lumot o'zgartirilmagan va to'g'ri. Hashing, digital signatures, version control orqali ta'minlanadi.\n\nAvailability\n\nTizim kerakli vaqtda ishlaydi. Redundancy, backup, disaster recovery orqali ta'minlanadi.\n\nManba: NIST/ISO kiberxavfsizlik standartlari",
+    "terms": [
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-cia-triad",
+        "english": "Cia triad",
+        "uzbek": "CIA uchburchagi",
+        "definition": "Maxfiylik, butunlik, mavjudlik - xavfsizlikning 3 asosi.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"cia triad\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-access-control",
+        "english": "Access control",
+        "uzbek": "Kirish nazorati",
+        "definition": "Kim nimaga kira olishini boshqarish.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"access control\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz asosiy tushunchalar bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q5-1",
+        "question": "\"ASOSIY TUSHUNCHALAR\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q5-1-a",
+            "text": "CIA Triada",
+            "isCorrect": true
+          },
+          {
+            "id": "q5-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q5-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: CIA Triada. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: ASOSIY TUSHUNCHALAR. CIA Triada. Kiberxavfsizlikning uchta ustuni"
+  },
+  {
+    "id": "lesson-06",
+    "slideNumber": 6,
+    "sectionId": "section-2",
+    "title": "ASOSIY TUSHUNCHALAR",
+    "oneSentence": "Asset, Threat, Vulnerability",
+    "simpleExplanation": "Asset, Threat, Vulnerability\n\nRiskni tushunish uchun uchta asosiy element\n\nAsset\n\nHimoyalanishi kerak bo'lgan qimmatbaho narsa\n\n• Ma'lumotlar (DB, fayllar)\n\n• Tizimlar (server, API)\n\n• Infratuzilma (tarmoq, cloud)\n\nThreat\n\nActivga zarar yetkazishi mumkin bo'lgan tahdid\n\n• Hakerlar (external)\n\n• Ichki xodimlar (insider)\n\n• Tabiat hodisalari\n\nVulnerability\n\nTahdid foydalanishi mumkin bo'lgan zaiflik\n\n• Eski dasturiy ta'minot\n\n• Noto'g'ri konfiguratsiya\n\n• Kuchsiz parollar\n\nRisk=Threat×Vulnerability→Assetga ta'sir",
+    "terms": [
+      {
+        "id": "term-vulnerability",
+        "english": "Vulnerability",
+        "uzbek": "Zaiflik",
+        "definition": "Tizimdagi xavfsizlik kamchiligi.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"vulnerability\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-threat",
+        "english": "Threat",
+        "uzbek": "Tahdid",
+        "definition": "Potensial xavf yoki zarar manbayi.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"threat\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz asosiy tushunchalar bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q6-1",
+        "question": "\"ASOSIY TUSHUNCHALAR\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q6-1-a",
+            "text": "Asset, Threat, Vulnerability",
+            "isCorrect": true
+          },
+          {
+            "id": "q6-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q6-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Asset, Threat, Vulnerability. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: ASOSIY TUSHUNCHALAR. Asset, Threat, Vulnerability. Riskni tushunish uchun uchta asosiy element"
+  },
+  {
+    "id": "lesson-07",
+    "slideNumber": 7,
+    "sectionId": "section-2",
+    "title": "ASOSIY TUSHUNCHALAR",
+    "oneSentence": "Risk = Ehtimollik × Ta'sir",
+    "simpleExplanation": "Risk = Ehtimollik × Ta'sir\n\nRiskni baholash formulasi\n\nRisk = L × I\n\nL\n\nLikelihood (ehtimollik)\n\nTahdidning yuz berish ehtimoli (1-5 yoki Low/Med/High)\n\nI\n\nImpact (ta'sir)\n\nYuz bersa, qanday oqibat (moliyaviy, reputatsiya, huquqiy)\n\nMisol:SQL injection zaifligi bor sayt. Ehtimollik = Medium (avtomatlashtirilgan asboblar bilan osongina topiladi). Ta'sir = High (to'liq DB'ga kirish). Risk =HIGH.\n\nBaholash darajalari\n\n1\n\nMinimal / Azo\n\n2\n\nLow / Past\n\n3\n\nMedium / O'rta\n\n4\n\nHigh / Yuqori\n\n5\n\nCritical / Kritik\n\nEslatma:Yuqori ta'sirli risk, hatto ehtimollik past bo'lsa ham, jiddiy e'tibor talab qiladi.\n\nManba: NIST SP 800-30 Risk Assessment",
+    "terms": [
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz asosiy tushunchalar bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q7-1",
+        "question": "\"ASOSIY TUSHUNCHALAR\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q7-1-a",
+            "text": "Risk = Ehtimollik × Ta'sir",
+            "isCorrect": true
+          },
+          {
+            "id": "q7-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q7-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Risk = Ehtimollik × Ta'sir. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: ASOSIY TUSHUNCHALAR. Risk = Ehtimollik × Ta'sir. Riskni baholash formulasi"
+  },
+  {
+    "id": "lesson-08",
+    "slideNumber": 8,
+    "sectionId": "section-2",
+    "title": "INTERAKTIV",
+    "oneSentence": "Quick Quiz #1: Bu riskmi?",
+    "simpleExplanation": "Quick Quiz #1: Bu riskmi?\n\n?\n\nSenario:\n\nSizning kompaniyangiz 5 yil oldin sotib olingan, end-of-life (EOL) bo'lgan CRM tizimidan foydalanmoqda. Bu tizim uchun yangilanishlar chiqarilmaydi. CRM'da 50,000+ mijozning shaxsiy ma'lumotlari saqlanadi. Tizim internetga ochiq.\n\nHA\n\nBu aniq risk\n\nYO'Q\n\nBu risk emas\n\nBILMADIM\n\nYana ma'lumot kerak\n\nJavobni keyingi slaydda ko'ramiz",
+    "terms": [
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz interaktiv bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q8-1",
+        "question": "\"INTERAKTIV\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q8-1-a",
+            "text": "Quick Quiz #1: Bu riskmi?",
+            "isCorrect": true
+          },
+          {
+            "id": "q8-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q8-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Quick Quiz #1: Bu riskmi?. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: INTERAKTIV. Quick Quiz #1: Bu riskmi?. ?"
+  },
+  {
+    "id": "lesson-09",
+    "slideNumber": 9,
+    "sectionId": "section-2",
+    "title": "QUIZ JAVOBI",
+    "oneSentence": "Ha, bu katta risk!",
+    "simpleExplanation": "Ha, bu katta risk!\n\nTo'g'ri javob: HA\n\nBu nafaqat risk, balkiYuqori (High)yokiKritik (Critical)risk.\n\nL\n\nEhtimollik = HIGH\n\nEOL tizimlar uchun exploit'lar ommabop. Shuningdek, ma'lumotlar internetga ochiq.\n\nI\n\nTa'sir = HIGH\n\n50,000+ mijoz ma'lumoti. GDPR buzilganligi uchun katta jarima. Reputatsiya zarar.\n\nRisk = HIGH × HIGH = CRITICAL\n\nNima qilish kerak?\n\n1\n\nTezda yangilash\n\nEOL tizimni qo'llab-quvvatlanadigan versiyaga o'tkazish\n\n2\n\nWAF o'rnatish\n\nWeb Application Firewall orqali himoya qo'shish\n\n3\n\nAccess cheklash\n\nTizimni faqat ichki tarmoqdan kirish mumkin qilish\n\n4\n\nMonitoring\n\nSIEM orqati shubhali faoliyatni kuzatish\n\nTakeaway:Eski tizim = zaiflik zaxirasi. Yangilash eng yaxshi himoya.",
+    "terms": [
+      {
+        "id": "term-firewall",
+        "english": "Firewall",
+        "uzbek": "Xavfsizlik devori",
+        "definition": "Tarmoq trafikini filtrlash tizimi.",
+        "lifeExample": "Bu tushuncha amalda: QUIZ JAVOBI mavzusida ishlatiladi.",
+        "commonMistake": "\"firewall\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: QUIZ JAVOBI mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-siem",
+        "english": "Siem",
+        "uzbek": "SIEM",
+        "definition": "Xavfsizlik hodisalarini markazlashtirilgan monitoring.",
+        "lifeExample": "Bu tushuncha amalda: QUIZ JAVOBI mavzusida ishlatiladi.",
+        "commonMistake": "\"siem\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-waf",
+        "english": "Waf",
+        "uzbek": "Web Application Firewall",
+        "definition": "Veb ilovalarni hujumlardan himoyalash devori.",
+        "lifeExample": "Bu tushuncha amalda: QUIZ JAVOBI mavzusida ishlatiladi.",
+        "commonMistake": "\"waf\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz quiz javobi bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q9-1",
+        "question": "\"QUIZ JAVOBI\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q9-1-a",
+            "text": "Ha, bu katta risk!",
+            "isCorrect": true
+          },
+          {
+            "id": "q9-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q9-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Ha, bu katta risk!. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: QUIZ JAVOBI. Ha, bu katta risk!. To'g'ri javob: HA"
+  },
+  {
+    "id": "lesson-10",
+    "slideNumber": 10,
+    "sectionId": "section-2",
+    "title": "INTERAKTIV",
+    "oneSentence": "Risk Game: 4 vaziyat",
+    "simpleExplanation": "Risk Game: 4 vaziyat\n\nHar bir vaziyat uchun L va I ni aniqlang\n\n1\n\nParol siyosati\n\nKompaniyada 8 ta belgidan kam parollar ishlatiladi. MFA yo'q. 200 ta xodim.\n\nEhtimollik (L):\n\n?\n\nTa'sir (I):\n\n?\n\n2\n\nBackup strategiyasi\n\nHar kuni tungi 02:00 da avtomatik backup. 3-2-1 qoidasi qo'llanilgan. Har hafta test.\n\nEhtimollik (L):\n\n?\n\nTa'sir (I):\n\n?\n\n3\n\nSQL Injection\n\nE-commerce saytda foydalanuvchi kiritmalari to'g'ridan-to'g'ri SQL so'rovga qo'shiladi.\n\nEhtimollik (L):\n\n?\n\nTa'sir (I):\n\n?\n\n4\n\nXodim o'qitish\n\nBarcha xodimlar phishing testidan o'tkazilgan. Muvaffaqiyatli test 95%. Har 3 oyda takrorlash.\n\nEhtimollik (L):\n\n?\n\nTa'sir (I):\n\n?\n\nDaftaringizga yozing, keyin matritsada joylashtiramiz",
+    "terms": [
+      {
+        "id": "term-phishing",
+        "english": "Phishing",
+        "uzbek": "Fishing (firibgarlik)",
+        "definition": "Soxta xabarlar orqali ma'lumot o'g'irlash.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"phishing\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz interaktiv bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q10-1",
+        "question": "\"INTERAKTIV\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q10-1-a",
+            "text": "Risk Game: 4 vaziyat",
+            "isCorrect": true
+          },
+          {
+            "id": "q10-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q10-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Risk Game: 4 vaziyat. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: INTERAKTIV. Risk Game: 4 vaziyat. Har bir vaziyat uchun L va I ni aniqlang"
+  },
+  {
+    "id": "lesson-11",
+    "slideNumber": 11,
+    "sectionId": "section-3",
+    "title": "ASOSIY TUSHUNCHALAR",
+    "oneSentence": "Risk Matrix 3×3",
+    "simpleExplanation": "Risk Matrix 3×3\n\nRisklarni vizual baholash\n\nL \\ I\n\nLow\n\nMed\n\nHigh\n\nHigh\n\nMED\n\nHIGH\n\nCRIT\n\nMed\n\nLOW\n\nMED\n\nHIGH\n\nLow\n\nLOW\n\nLOW\n\nMED\n\nLow\n\nMedium\n\nHigh\n\nCritical\n\nRisk Game javoblari\n\n1. Parol siyosati\n\nHIGH\n\nL=High, I=High → Kritik risk\n\n2. Backup strategiyasi\n\nLOW\n\nL=Low, I=Low → Past risk\n\n3. SQL Injection\n\nCRIT\n\nL=High, I=High → Kritik risk\n\n4. Xodim o'qitish\n\nLOW\n\nL=Low, I=Med → Past risk",
+    "terms": [
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz asosiy tushunchalar bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q11-1",
+        "question": "\"ASOSIY TUSHUNCHALAR\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q11-1-a",
+            "text": "Risk Matrix 3×3",
+            "isCorrect": true
+          },
+          {
+            "id": "q11-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q11-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Risk Matrix 3×3. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: ASOSIY TUSHUNCHALAR. Risk Matrix 3×3. Risklarni vizual baholash"
+  },
+  {
+    "id": "lesson-12",
+    "slideNumber": 12,
+    "sectionId": "section-3",
+    "title": "ASOSIY TUSHUNCHALAR",
+    "oneSentence": "Risk Response: 4 strategiya",
+    "simpleExplanation": "Risk Response: 4 strategiya\n\nRisklarni boshqarish usullari\n\nMitigate\n\nRisk ehtimolligi yoki ta'sirini kamaytirish\n\n• Patch management\n\n• Firewall o'rnatish\n\n• MFA joriy etish\n\nEng keng tarqalgan\n\nAvoid\n\nRiskni butunlay oldini olish\n\n• Xavfli xizmatni o'chirish\n\n• EOL tizimdan voz kechish\n\n• Ma'lumot saqlamaslik\n\nQat'iy yondashuv\n\nTransfer\n\nRiskni boshqa tomonga o'tkazish\n\n• Cyber insurance\n\n• Outsourcing (MSSP)\n\n• Cloud provayder\n\nMoliyaviy himoya\n\nAccept\n\nRiskni qabul qilish (kam ta'sirli)\n\n• Ruxsat etilgan risk\n\n• Monitoring davom etadi\n\n• Resurslarni tejash\n\nRuxsat etilgan",
+    "terms": [
+      {
+        "id": "term-firewall",
+        "english": "Firewall",
+        "uzbek": "Xavfsizlik devori",
+        "definition": "Tarmoq trafikini filtrlash tizimi.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"firewall\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-patch",
+        "english": "Patch",
+        "uzbek": "Yangilanish (yamoq)",
+        "definition": "Dasturiy ta'minotdagi xatoni tuzatish.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"patch\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz asosiy tushunchalar bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q12-1",
+        "question": "\"ASOSIY TUSHUNCHALAR\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q12-1-a",
+            "text": "Risk Response: 4 strategiya",
+            "isCorrect": true
+          },
+          {
+            "id": "q12-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q12-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Risk Response: 4 strategiya. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: ASOSIY TUSHUNCHALAR. Risk Response: 4 strategiya. Risklarni boshqarish usullari"
+  },
+  {
+    "id": "lesson-13",
+    "slideNumber": 13,
+    "sectionId": "section-3",
+    "title": "ASOSIY TUSHUNCHALAR",
+    "oneSentence": "Controls: Prevent/Detect/Correct",
+    "simpleExplanation": "Controls: Prevent/Detect/Correct\n\nHimoya choralari turlari\n\nPreventive\n\nHodisani oldini olish uchun\n\n• Firewall, access control\n\n• MFA, encryption\n\n• Security training\n\nDetective\n\nHodisani aniqlash uchun\n\n• IDS/IPS, SIEM\n\n• Log monitoring\n\n• Audit trails\n\nCorrective\n\nOqibatlarni tuzatish uchun\n\n• Backup restore\n\n• Incident response\n\n• Patch management\n\nDefense in Depth\n\nBir qatlam yetarli emas.Oldini olish+Aniqlash+Tuzatish= Kuchli himoya.\n\nMisol: Login himoyasi\n\nP\n\nPreventive: Kuchli parol siyosati\n\nD\n\nDetective: Failed login loglari\n\nC\n\nCorrective: Account lockout",
+    "terms": [
+      {
+        "id": "term-firewall",
+        "english": "Firewall",
+        "uzbek": "Xavfsizlik devori",
+        "definition": "Tarmoq trafikini filtrlash tizimi.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"firewall\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-encryption",
+        "english": "Encryption",
+        "uzbek": "Shifrlash",
+        "definition": "Ma'lumotlarni o'qib bo'lmaydigan shaklga o'tkazish.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"encryption\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-patch",
+        "english": "Patch",
+        "uzbek": "Yangilanish (yamoq)",
+        "definition": "Dasturiy ta'minotdagi xatoni tuzatish.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"patch\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-ids",
+        "english": "Ids",
+        "uzbek": "Hujumni aniqlash tizimi",
+        "definition": "Tarmoqdagi shubhali faoliyatni aniqlash.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"ids\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-ips",
+        "english": "Ips",
+        "uzbek": "Hujumni oldini olish tizimi",
+        "definition": "Aniqlangan hujumlarni avtomatik bloklash.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"ips\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-siem",
+        "english": "Siem",
+        "uzbek": "SIEM",
+        "definition": "Xavfsizlik hodisalarini markazlashtirilgan monitoring.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"siem\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-incident-response",
+        "english": "Incident response",
+        "uzbek": "Hodisaga javob berish",
+        "definition": "Xavfsizlik hodisasiga tizimli javob berish jarayoni.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"incident response\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-access-control",
+        "english": "Access control",
+        "uzbek": "Kirish nazorati",
+        "definition": "Kim nimaga kira olishini boshqarish.",
+        "lifeExample": "Bu tushuncha amalda: ASOSIY TUSHUNCHALAR mavzusida ishlatiladi.",
+        "commonMistake": "\"access control\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz asosiy tushunchalar bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q13-1",
+        "question": "\"ASOSIY TUSHUNCHALAR\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q13-1-a",
+            "text": "Controls: Prevent/Detect/Correct",
+            "isCorrect": true
+          },
+          {
+            "id": "q13-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q13-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Controls: Prevent/Detect/Correct. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: ASOSIY TUSHUNCHALAR. Controls: Prevent/Detect/Correct. Himoya choralari turlari"
+  },
+  {
+    "id": "lesson-14",
+    "slideNumber": 14,
+    "sectionId": "section-3",
+    "title": "CASE-STUDY #1",
+    "oneSentence": "Login hujumi + ma'lumot sizishi",
+    "simpleExplanation": "Login hujumi + ma'lumot sizishi\n\nCredential stuffing hujumi\n\nHikoya\n\nUniversitet test platformasida admin hisobidan g'alati kirishlar qayd etildi. Tungi soat 02:13 da admin panelga kirilgan, 02:16 da 1842 ta foydalanuvchi ma'lumoti export qilindi.\n\n02:13\n\nKirish\n\n02:16\n\nExport\n\n3 daqiqa\n\nDavomiylik\n\nMuammo:Admin paroli boshqa saytdan olingan ma'lumotlar oqimida (breach dump) topilgan. Hujumchi avtomatlashtirilgan asbobi bilan \"credential stuffing\" qilgan.\n\nLoglar (qisqartirilgan)\n\n[02:12:41]AUTH_FAIL user=admin ip=185.XX.10.21 reason=bad_password\n\n[02:12:44]AUTH_FAIL user=admin ip=185.XX.10.21 reason=bad_password\n\n[02:13:02]AUTH_OK user=admin ip=185.XX.10.21 mfa=OFF\n\n[02:13:10]ADMIN action=EXPORT_USERS count=1842\n\n[02:15:33]ADMIN action=RESET_PASSWORD user=student_0412\n\n[02:16:09]API endpoint=/api/v1/users/export status=200 size=8.4MB\n\n2 ta asosiy muammo nima?\n\nBirinchi 3 qadam nima?\n\nQaysi loglar isbot uchun eng muhim?",
+    "terms": [
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: CASE-STUDY #1 mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz case-study #1 bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q14-1",
+        "question": "\"CASE-STUDY #1\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q14-1-a",
+            "text": "Login hujumi + ma'lumot sizishi",
+            "isCorrect": true
+          },
+          {
+            "id": "q14-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q14-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Login hujumi + ma'lumot sizishi. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: CASE-STUDY #1. Login hujumi + ma'lumot sizishi. Credential stuffing hujumi"
+  },
+  {
+    "id": "lesson-15",
+    "slideNumber": 15,
+    "sectionId": "section-3",
+    "title": "CASE-STUDY #1 ANALIZ",
+    "oneSentence": "Qayerda xato?",
+    "simpleExplanation": "Qayerda xato?\n\n3 ta asosiy sabab\n\n1\n\nMFA yo'q\n\nLogda ko'rinib turibdi:mfa=OFF. Agar MFA bo'lganda, hujumchi admin panelga kira olmasdi.\n\nYechim:Barcha admin hisoblari uchun MFA majburiy qilish\n\n2\n\nMonitoring yetishmaydi\n\n2 ta muvaffaqiyatsiz urinishdan keyin darhol muvaffaqiyatli kirish. Bu shubhali, lekin hech kim bilmagan.\n\nYechim:SIEM bilan real-time monitoring va alerting\n\n3\n\nExport nazoratsiz\n\n1842 ta foydalanuvchi ma'lumoti 3 daqiqa ichida export qilingan. Hech qanday tasdiqlash yo'q.\n\nYechim:Katta exportlar uchun approval workflow\n\nTakeaway: \"Parol yetmaydi: MFA + monitoring shart.\"",
+    "terms": [
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: CASE-STUDY #1 ANALIZ mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-siem",
+        "english": "Siem",
+        "uzbek": "SIEM",
+        "definition": "Xavfsizlik hodisalarini markazlashtirilgan monitoring.",
+        "lifeExample": "Bu tushuncha amalda: CASE-STUDY #1 ANALIZ mavzusida ishlatiladi.",
+        "commonMistake": "\"siem\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz case-study #1 analiz bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q15-1",
+        "question": "\"CASE-STUDY #1 ANALIZ\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q15-1-a",
+            "text": "Qayerda xato?",
+            "isCorrect": true
+          },
+          {
+            "id": "q15-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q15-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Qayerda xato?. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: CASE-STUDY #1 ANALIZ. Qayerda xato?. 3 ta asosiy sabab"
+  },
+  {
+    "id": "lesson-16",
+    "slideNumber": 16,
+    "sectionId": "section-4",
+    "title": "HUJUMLARGA JAVOB BERISH",
+    "oneSentence": "Incident Response Lifecycle",
+    "simpleExplanation": "Incident Response Lifecycle\n\nNIST SP 800-61 asosida\n\nDetect\n\nAniqlash\n\nContain\n\nCheklash\n\nEradicate\n\nYoq qilish\n\nRecover\n\nTiklash\n\nLessons\n\nXulosa\n\nNima qilish kerak?\n\n• SIEM alertlari\n\n• Log tahlili\n\n• IOC qidirish\n\nNima qilish kerak?\n\n• Tarmoqni ajratish\n\n• Hisobni bloklash\n\n• IP bloklash\n\nNima qilish kerak?\n\n• Malware o'chirish\n\n• Zaiflik yopish\n\n• Parol almashtirish\n\nNima qilish kerak?\n\n• Backup tiklash\n\n• Tizimni qayta ishga tushirish\n\n• Monitoring\n\nNima qilish kerak?\n\n• Post-mortem\n\n• Jarima olish\n\n• Jarayonni yangilash\n\nManba: NIST SP 800-61 Computer Security Incident Handling Guide",
+    "terms": [
+      {
+        "id": "term-malware",
+        "english": "Malware",
+        "uzbek": "Zararli dastur",
+        "definition": "Kompyuterga zarar yetkazuvchi dasturiy ta'minot.",
+        "lifeExample": "Bu tushuncha amalda: HUJUMLARGA JAVOB BERISH mavzusida ishlatiladi.",
+        "commonMistake": "\"malware\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-siem",
+        "english": "Siem",
+        "uzbek": "SIEM",
+        "definition": "Xavfsizlik hodisalarini markazlashtirilgan monitoring.",
+        "lifeExample": "Bu tushuncha amalda: HUJUMLARGA JAVOB BERISH mavzusida ishlatiladi.",
+        "commonMistake": "\"siem\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-incident-response",
+        "english": "Incident response",
+        "uzbek": "Hodisaga javob berish",
+        "definition": "Xavfsizlik hodisasiga tizimli javob berish jarayoni.",
+        "lifeExample": "Bu tushuncha amalda: HUJUMLARGA JAVOB BERISH mavzusida ishlatiladi.",
+        "commonMistake": "\"incident response\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz hujumlarga javob berish bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q16-1",
+        "question": "\"HUJUMLARGA JAVOB BERISH\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q16-1-a",
+            "text": "Incident Response Lifecycle",
+            "isCorrect": true
+          },
+          {
+            "id": "q16-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q16-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Incident Response Lifecycle. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: HUJUMLARGA JAVOB BERISH. Incident Response Lifecycle. NIST SP 800-61 asosida"
+  },
+  {
+    "id": "lesson-17",
+    "slideNumber": 17,
+    "sectionId": "section-4",
+    "title": "INTERAKTIV",
+    "oneSentence": "Quick Quiz #2: Birinchi nima qilasiz?",
+    "simpleExplanation": "Quick Quiz #2: Birinchi nima qilasiz?\n\n?\n\nSenario:\n\nTungi soat 03:00 da SIEM alert keldi: \"Multiple failed login attempts on production database server from unknown IP\". 50+ muvaffaqiyatsiz urinish. Oxirgi 5 daqiqa ichida.\n\nIP ni bloklash\n\nFirewall'da IP ni to'sish\n\nHisobni bloklash\n\nNishondagi hisobni o'chirish\n\nLoglarni ko'rmoq\n\nBatafsil tahlil qilish\n\nBoshlig'ga xabar\n\nTezkor xabar yuborish\n\nO'zingiz uchun tanlang, keyingi slaydda tahlil qilamiz",
+    "terms": [
+      {
+        "id": "term-firewall",
+        "english": "Firewall",
+        "uzbek": "Xavfsizlik devori",
+        "definition": "Tarmoq trafikini filtrlash tizimi.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"firewall\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-siem",
+        "english": "Siem",
+        "uzbek": "SIEM",
+        "definition": "Xavfsizlik hodisalarini markazlashtirilgan monitoring.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"siem\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz interaktiv bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q17-1",
+        "question": "\"INTERAKTIV\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q17-1-a",
+            "text": "Quick Quiz #2: Birinchi nima qilasiz?",
+            "isCorrect": true
+          },
+          {
+            "id": "q17-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q17-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Quick Quiz #2: Birinchi nima qilasiz?. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: INTERAKTIV. Quick Quiz #2: Birinchi nima qilasiz?. ?"
+  },
+  {
+    "id": "lesson-18",
+    "slideNumber": 18,
+    "sectionId": "section-4",
+    "title": "QUIZ JAVOBI",
+    "oneSentence": "Containment avval!",
+    "simpleExplanation": "Containment avval!\n\nTo'g'ri javob\n\nBirinchi qadam:IP ni bloklash(firewall'da) yokihisobni vaqtinchalik bloklash.\n\nMaqsad: hujumni tarqalishini to'xtatish. Keyin tahlil qilish.\n\nIP bloklash (1-2 daqiqa)\n\nFirewall/WAF'da manba IP ni darhol to'sish. Tezkor va samarali.\n\nHisobni bloklash (agar kerak)\n\nAgar ma'lum hisob nishonda bo'lsa, vaqtinchalik o'chirish.\n\nKeyin tahlil (5-10 daqiqa)\n\nLoglarni ko'rib, hujum mohiyatini tushunish. Qayta hujum bo'ladimi?\n\nNima noto'g'ri?\n\nFaqat log ko'rish\n\nVaqt yo'q! Hujum davom etmoqda. Oldin to'xtatish kerak.\n\nBoshlig'ga xabar\n\nXabar berish kerak, lekin avval containment. Keyin xabar.\n\nEslatma\n\nContainment zarar yetkazishi mumkin (business disruption). Lekin odatda zarur.\n\nQoida:\"Detect → Contain → Analyze\". Containment avval!",
+    "terms": [
+      {
+        "id": "term-firewall",
+        "english": "Firewall",
+        "uzbek": "Xavfsizlik devori",
+        "definition": "Tarmoq trafikini filtrlash tizimi.",
+        "lifeExample": "Bu tushuncha amalda: QUIZ JAVOBI mavzusida ishlatiladi.",
+        "commonMistake": "\"firewall\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-waf",
+        "english": "Waf",
+        "uzbek": "Web Application Firewall",
+        "definition": "Veb ilovalarni hujumlardan himoyalash devori.",
+        "lifeExample": "Bu tushuncha amalda: QUIZ JAVOBI mavzusida ishlatiladi.",
+        "commonMistake": "\"waf\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz quiz javobi bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q18-1",
+        "question": "\"QUIZ JAVOBI\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q18-1-a",
+            "text": "Containment avval!",
+            "isCorrect": true
+          },
+          {
+            "id": "q18-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q18-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Containment avval!. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: QUIZ JAVOBI. Containment avval!. To'g'ri javob"
+  },
+  {
+    "id": "lesson-19",
+    "slideNumber": 19,
+    "sectionId": "section-4",
+    "title": "QONUN VA ETIKA",
+    "oneSentence": "Crime, Law, Ethics farqi",
+    "simpleExplanation": "Crime, Law, Ethics farqi\n\nUchta asosiy yo'nalish\n\nCrime\n\nQonun buzilgan harakat\n\nKiberjinoyatlar:\n\n• Phishing\n\n• Malware tarqatish\n\n• Ma'lumot o'g'irlash\n\n• DDoS hujumlari\n\nJazo:\n\n• Jinoyat javobgarligi\n\n• Jarima, qamoq\n\nJinoyat — qonun buzish\n\nLaw\n\nDavlat tomonidan belgilangan qoidalar\n\nXalqaro:\n\n• GDPR (EU)\n\n• NIST (USA)\n\n• ISO 27001\n\nO'zbekiston:\n\n• Axborotlashtirish to'g'risida\n\n• Shaxsiy ma'lumotlar\n\n• (manbada tekshiriladi)\n\nQonun — majburiy qoidalar\n\nEthics\n\nProfessional axloq qoidalari\n\nTamoyillar:\n\n• Privacy vs Security\n\n• Responsible disclosure\n\n• Ethical hacking\n\n• Transparency\n\nProfessional:\n\n• (ISC)² Code of Ethics\n\n• ISACA Standards\n\nEtika — o'zimiz tanlaymiz\n\nFarq:Qonun buzish = jazo. Etika buzish = ishdan bo'shatish + reputatsiya yo'qotish.",
+    "terms": [
+      {
+        "id": "term-phishing",
+        "english": "Phishing",
+        "uzbek": "Fishing (firibgarlik)",
+        "definition": "Soxta xabarlar orqali ma'lumot o'g'irlash.",
+        "lifeExample": "Bu tushuncha amalda: QONUN VA ETIKA mavzusida ishlatiladi.",
+        "commonMistake": "\"phishing\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-malware",
+        "english": "Malware",
+        "uzbek": "Zararli dastur",
+        "definition": "Kompyuterga zarar yetkazuvchi dasturiy ta'minot.",
+        "lifeExample": "Bu tushuncha amalda: QONUN VA ETIKA mavzusida ishlatiladi.",
+        "commonMistake": "\"malware\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-ddos",
+        "english": "Ddos",
+        "uzbek": "DDoS hujumi",
+        "definition": "Tizimni ortiqcha so'rovlar bilan to'xtatish hujumi.",
+        "lifeExample": "Bu tushuncha amalda: QONUN VA ETIKA mavzusida ishlatiladi.",
+        "commonMistake": "\"ddos\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz qonun va etika bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q19-1",
+        "question": "\"QONUN VA ETIKA\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q19-1-a",
+            "text": "Crime, Law, Ethics farqi",
+            "isCorrect": true
+          },
+          {
+            "id": "q19-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q19-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Crime, Law, Ethics farqi. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: QONUN VA ETIKA. Crime, Law, Ethics farqi. Uchta asosiy yo'nalish"
+  },
+  {
+    "id": "lesson-20",
+    "slideNumber": 20,
+    "sectionId": "section-4",
+    "title": "INTERAKTIV",
+    "oneSentence": "Forensics mini: Timeline topish",
+    "simpleExplanation": "Forensics mini: Timeline topish\n\nCase #1 loglaridan timeline tuzing\n\nLoglar\n\n[02:12:41]AUTH_FAIL user=admin ip=185.XX.10.21\n\n[02:12:44]AUTH_FAIL user=admin ip=185.XX.10.21\n\n[02:13:02]AUTH_OK user=admin ip=185.XX.10.21 mfa=OFF\n\n[02:13:10]ADMIN action=EXPORT_USERS count=1842\n\n[02:15:33]ADMIN action=RESET_PASSWORD user=student_0412\n\n[02:16:09]API endpoint=/api/v1/users/export status=200 size=8.4MB\n\nVazifa:\n\n1. Timeline tuzing (vaqt bo'yicha)\n\n2. Nima bo'lganini tavsiflang\n\n3. Eng muhim dalilni toping\n\nYordam\n\nAUTH_FAIL nima?\n\nMuvaffaqiyatsiz kirish urinishi\n\nAUTH_OK nima?\n\nMuvaffaqiyatli kirish\n\nEXPORT_USERS?\n\nFoydalanuvchilar ma'lumotini eksport\n\n8.4MB nima degani?\n\nKatta hajmdagi ma'lumot yuklangan\n\nJavob keyingi slaydda",
+    "terms": [
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz interaktiv bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q20-1",
+        "question": "\"INTERAKTIV\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q20-1-a",
+            "text": "Forensics mini: Timeline topish",
+            "isCorrect": true
+          },
+          {
+            "id": "q20-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q20-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Forensics mini: Timeline topish. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: INTERAKTIV. Forensics mini: Timeline topish. Case #1 loglaridan timeline tuzing"
+  },
+  {
+    "id": "lesson-21",
+    "slideNumber": 21,
+    "sectionId": "section-5",
+    "title": "FORENSICS JAVOBI",
+    "oneSentence": "Timeline va dalillar",
+    "simpleExplanation": "Timeline va dalillar\n\nTimeline\n\n02:12:41\n\nBirinchi muvaffaqiyatsiz urinish\n\n02:12:44\n\nIkkinchi muvaffaqiyatsiz urinish\n\n02:13:02\n\nMuvaffaqiyatli kirish (MFA yo'q)\n\n02:13:10\n\n1842 ta foydalanuvchi export qilindi\n\n02:15:33\n\nBir foydalanuvchi paroli o'zgartirildi\n\n02:16:09\n\nAPI orqali 8.4MB ma'lumot yuklandi\n\nXulosa\n\nHujumchi2 ta muvaffaqiyatsizurinishdan keyinmuvaffaqiyatlikirdi.3 daqiqa ichida1842 ta foydalanuvchi ma'lumotini o'g'irladi.\n\nEng muhim dalillar\n\n1. IP manzil\n\n185.XX.10.21 — hujumchi manzili\n\n2. Vaqt oralig'i\n\n02:13:02 dan 02:16:09 gacha — 3 daqiqa\n\n3. Hajm\n\n8.4MB — katta hajmdagi ma'lumot\n\n4. MFA yo'qligi\n\nmfa=OFF — zaiflik dalili",
+    "terms": [
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: FORENSICS JAVOBI mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz forensics javobi bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q21-1",
+        "question": "\"FORENSICS JAVOBI\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q21-1-a",
+            "text": "Timeline va dalillar",
+            "isCorrect": true
+          },
+          {
+            "id": "q21-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q21-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Timeline va dalillar. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: FORENSICS JAVOBI. Timeline va dalillar. Timeline"
+  },
+  {
+    "id": "lesson-22",
+    "slideNumber": 22,
+    "sectionId": "section-5",
+    "title": "DIGITAL FORENSICS",
+    "oneSentence": "Chain of Custody",
+    "simpleExplanation": "Chain of Custody\n\nRaqamli dalillarni saqlash zanjiri\n\nNima uchun muhim?\n\nSudda dalilning ishonchliligito'liq va uzluksizhujjatlashtirishga bog'liq.\n\nAgar chain of custody buzilsa, dalilinkor etilishimumkin.\n\n1\n\nCollect (Yig'ish)\n\nDalilni yig'ish vaqti, joyi, kim tomonidan\n\n2\n\nPreserve (Saqlash)\n\nHash yaratish (MD5/SHA-256), nusxa olish\n\n3\n\nAnalyze (Tahlil)\n\nKim tahlil qildi, qachon, qanday usul\n\n4\n\nReport (Hisobot)\n\nBatafsil hisobot, xulosa\n\n1-LINER\n\n\"Chain of custody = dalilningto'liq,uzluksizvahujjatlashtirilgantarixi.\"\n\nHujjatda bo'lishi kerak:\n\n• Dalil tavsifi (nomi, turi, hajmi)\n\n• Yig'ilgan vaqt va joy\n\n• Kim yig'gan (F.I.O., lavozim)\n\n• Hash qiymati (MD5/SHA-256)\n\n• Kimga topshirilgan (har bir o'tish)\n\n• Saqlash joyi (xona, shkaf, seyf)\n\nMaslahat:Har bir bosqichda imzo va sana. Hech narsa unutilmasin.",
+    "terms": [],
+    "realLifeScenario": "Tasavvur qiling: siz digital forensics bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q22-1",
+        "question": "\"DIGITAL FORENSICS\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q22-1-a",
+            "text": "Chain of Custody",
+            "isCorrect": true
+          },
+          {
+            "id": "q22-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q22-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Chain of Custody. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: DIGITAL FORENSICS. Chain of Custody. Raqamli dalillarni saqlash zanjiri"
+  },
+  {
+    "id": "lesson-23",
+    "slideNumber": 23,
+    "sectionId": "section-5",
+    "title": "CASE-STUDY #2",
+    "oneSentence": "Ransomware + backup yo'q",
+    "simpleExplanation": "Ransomware + backup yo'q\n\nTiklanish imkonsiz bo'ldi\n\nHikoya\n\nErta tongda serverlar \".locked\" kengaytmasi bilan shifrlangan. Adminlar backup bor deb o'ylagan, lekin backup ham shu server ichida edi.\n\n0\n\nTiklanish nuqtasi\n\n100%\n\nMa'lumot yo'qotish\n\nMuammo:Backup 3-2-1 qoidasi buzilgan. Barcha nusxalar bir xil joyda.\n\nLoglar\n\n[09:18]ALERT suspicious_process=encryptor.exe host=APP-SRV1\n\n[09:20]FILES mass_rename detected path=/data/exams/\n\n[09:22]BACKUP last_success=NONE (job disabled)\n\n[09:24]DB connection_fail reason=storage_encrypted\n\n[09:30]NOTE ransom_note_found README_RESTORE.txt\n\nNega tiklanish imkonsiz bo'ldi?\n\n\"Backup 3-2-1\" nima?\n\nDR bo'lsa, 1 soatda nima qilinardi?",
+    "terms": [
+      {
+        "id": "term-ransomware",
+        "english": "Ransomware",
+        "uzbek": "Fidye dasturi",
+        "definition": "Ma'lumotlarni shifrllab, pul talab qiluvchi virus.",
+        "lifeExample": "Bu tushuncha amalda: CASE-STUDY #2 mavzusida ishlatiladi.",
+        "commonMistake": "\"ransomware\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz case-study #2 bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q23-1",
+        "question": "\"CASE-STUDY #2\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q23-1-a",
+            "text": "Ransomware + backup yo'q",
+            "isCorrect": true
+          },
+          {
+            "id": "q23-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q23-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Ransomware + backup yo'q. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: CASE-STUDY #2. Ransomware + backup yo'q. Tiklanish imkonsiz bo'ldi"
+  },
+  {
+    "id": "lesson-24",
+    "slideNumber": 24,
+    "sectionId": "section-5",
+    "title": "CASE-STUDY #2 ANALIZ",
+    "oneSentence": "Nega tiklanmadi?",
+    "simpleExplanation": "Nega tiklanmadi?\n\nBackup 3-2-1 va Disaster Recovery\n\n3 ta sabab\n\n1\n\nBackup job o'chiq\n\nLogda:last_success=NONE (job disabled)\n\n2\n\nBarcha nusxalar bir joyda\n\nBackup ham shu server ichida. Ransomware ham uni shifrlagan.\n\n3\n\nDR rejasi yo'q\n\nDisaster Recovery plan yo'q. Nima qilishni bilmadilar.\n\nTakeaway: \"Backup bor degani — tiklanasiz degani emas.\"\n\nBackup 3-2-1 qoidasi\n\n3\n\n3 ta nusxa\n\nAsl + 2 ta backup\n\n2\n\n2 ta media\n\nDisk + Cloud/Tape\n\n1\n\n1 ta off-site\n\nGeografik alohida\n\nDR bo'lsa nima qilinardi?\n\n1. DR saytga o'tish (failover)\n\n2. Off-site backup'dan tiklash\n\n3. Ishlashni davom ettirish\n\nRTO: 1 soat | RPO: 24 soat",
+    "terms": [
+      {
+        "id": "term-ransomware",
+        "english": "Ransomware",
+        "uzbek": "Fidye dasturi",
+        "definition": "Ma'lumotlarni shifrllab, pul talab qiluvchi virus.",
+        "lifeExample": "Bu tushuncha amalda: CASE-STUDY #2 ANALIZ mavzusida ishlatiladi.",
+        "commonMistake": "\"ransomware\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz case-study #2 analiz bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q24-1",
+        "question": "\"CASE-STUDY #2 ANALIZ\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q24-1-a",
+            "text": "Nega tiklanmadi?",
+            "isCorrect": true
+          },
+          {
+            "id": "q24-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q24-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Nega tiklanmadi?. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: CASE-STUDY #2 ANALIZ. Nega tiklanmadi?. Backup 3-2-1 va Disaster Recovery"
+  },
+  {
+    "id": "lesson-25",
+    "slideNumber": 25,
+    "sectionId": "section-5",
+    "title": "ARXITEKTURA",
+    "oneSentence": "Zero Trust: 5 element",
+    "simpleExplanation": "Zero Trust: 5 element\n\n\"Never trust, always verify\"\n\nIdentity\n\nIdentity\n\nKim? MFA, biometrika\n\nDevice\n\nQaysi qurilma? Trusted?\n\nNetwork\n\nSegmentation, micro-perimeter\n\nData\n\nClassification, encryption\n\nApplication\n\nAccess control, monitoring\n\nTamoyil:Ichki tarmoqda ham tashqarida ham —hech kimga ishonma. Har doim tekshir.",
+    "terms": [
+      {
+        "id": "term-encryption",
+        "english": "Encryption",
+        "uzbek": "Shifrlash",
+        "definition": "Ma'lumotlarni o'qib bo'lmaydigan shaklga o'tkazish.",
+        "lifeExample": "Bu tushuncha amalda: ARXITEKTURA mavzusida ishlatiladi.",
+        "commonMistake": "\"encryption\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: ARXITEKTURA mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-zero-trust",
+        "english": "Zero trust",
+        "uzbek": "Nol ishonch",
+        "definition": "Hech kimga va hech narsaga ishonmaslik xavfsizlik modeli.",
+        "lifeExample": "Bu tushuncha amalda: ARXITEKTURA mavzusida ishlatiladi.",
+        "commonMistake": "\"zero trust\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-access-control",
+        "english": "Access control",
+        "uzbek": "Kirish nazorati",
+        "definition": "Kim nimaga kira olishini boshqarish.",
+        "lifeExample": "Bu tushuncha amalda: ARXITEKTURA mavzusida ishlatiladi.",
+        "commonMistake": "\"access control\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz arxitektura bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q25-1",
+        "question": "\"ARXITEKTURA\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q25-1-a",
+            "text": "Zero Trust: 5 element",
+            "isCorrect": true
+          },
+          {
+            "id": "q25-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q25-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Zero Trust: 5 element. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: ARXITEKTURA. Zero Trust: 5 element. \"Never trust, always verify\""
+  },
+  {
+    "id": "lesson-26",
+    "slideNumber": 26,
+    "sectionId": "section-6",
+    "title": "INTERAKTIV",
+    "oneSentence": "Architecture Challenge",
+    "simpleExplanation": "Architecture Challenge\n\nZero Trust elementlarini joylashtiring\n\nSenario\n\nE-commerce platforma: foydalanuvchilar login qiladi, buyurtma beradi, adminlar mahsulotlarni boshqaradi. Quyidagi himoya choralari qayerga qo'yiladi?\n\nMFA\n\nQayerga qo'yiladi?\n\nRate Limiting\n\nQayerga qo'yiladi?\n\nRBAC\n\nQayerga qo'yiladi?\n\nAudit Logs\n\nQayerga qo'yiladi?\n\nWAF\n\nQayerga qo'yiladi?\n\nLeast Privilege\n\nQayerga qo'yiladi?\n\nJavob yo'nalishi\n\nMFA → Login\n\nBarcha foydalanuvchilar uchun\n\nRate Limiting → API\n\nBrute-force oldini olish\n\nRBAC → Admin panel\n\nRole-based access control\n\nAudit Logs → Hamma joyda\n\nBarcha muhim amallar loglanadi\n\nWAF → Tarmoq cheti\n\nInternetdan kirish nuqtasi\n\nLeast Privilege → Hamma joyda\n\nFaqat kerakli ruxsatlar",
+    "terms": [
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-waf",
+        "english": "Waf",
+        "uzbek": "Web Application Firewall",
+        "definition": "Veb ilovalarni hujumlardan himoyalash devori.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"waf\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-rbac",
+        "english": "Rbac",
+        "uzbek": "Rolga asoslangan kirish nazorati",
+        "definition": "Foydalanuvchilarga rol bo'yicha ruxsat berish.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"rbac\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-zero-trust",
+        "english": "Zero trust",
+        "uzbek": "Nol ishonch",
+        "definition": "Hech kimga va hech narsaga ishonmaslik xavfsizlik modeli.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"zero trust\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-access-control",
+        "english": "Access control",
+        "uzbek": "Kirish nazorati",
+        "definition": "Kim nimaga kira olishini boshqarish.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"access control\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-audit-log",
+        "english": "Audit log",
+        "uzbek": "Audit jurnali",
+        "definition": "Barcha harakatlarning qayd etilgan yozuvi.",
+        "lifeExample": "Bu tushuncha amalda: INTERAKTIV mavzusida ishlatiladi.",
+        "commonMistake": "\"audit log\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz interaktiv bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q26-1",
+        "question": "\"INTERAKTIV\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q26-1-a",
+            "text": "Architecture Challenge",
+            "isCorrect": true
+          },
+          {
+            "id": "q26-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q26-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Architecture Challenge. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: INTERAKTIV. Architecture Challenge. Zero Trust elementlarini joylashtiring"
+  },
+  {
+    "id": "lesson-27",
+    "slideNumber": 27,
+    "sectionId": "section-6",
+    "title": "STRATEGIYA",
+    "oneSentence": "Policy: 6 minimal qoida",
+    "simpleExplanation": "Policy: 6 minimal qoida\n\nHar qanday kompaniya uchun\n\n1\n\nParol siyosati\n\nKuchli parollar va muntazam almashtirish\n\n• 12+ belgi\n\n• Harf, raqam, simvol\n\n• 90 kunda almashtirish\n\n2\n\nMFA majburiy\n\nBarcha muhim hisoblar uchun ikki faktorli autentifikatsiya\n\n• Admin hisoblari\n\n• VPN kirish\n\n• Cloud platformalar\n\n3\n\nBackup 3-2-1\n\nMuntazam zaxira nusxalar va off-site saqlash\n\n• Har kuni backup\n\n• 3-2-1 qoidasi\n\n• Har oyda test\n\n4\n\nPatch management\n\nDasturiy ta'minotni yangilab turish\n\n• Kritik: 24-48 soat\n\n• Yuqori: 1 hafta\n\n• O'rta: 1 oy\n\n5\n\nAccess control\n\nMinimal ruxsatlar tamoyili\n\n• Least privilege\n\n• Role-based (RBAC)\n\n• Muntazam review\n\n6\n\nXodim o'qitish\n\nKiberxavfsizlik ongini oshirish\n\n• Phishing testlari\n\n• Har 6 oyda trening\n\n• Incident response\n\nEslatma:Bu minimal qoidalar. Kompaniya hajmiga qarab qo'shimchalar kerak.",
+    "terms": [
+      {
+        "id": "term-phishing",
+        "english": "Phishing",
+        "uzbek": "Fishing (firibgarlik)",
+        "definition": "Soxta xabarlar orqali ma'lumot o'g'irlash.",
+        "lifeExample": "Bu tushuncha amalda: STRATEGIYA mavzusida ishlatiladi.",
+        "commonMistake": "\"phishing\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: STRATEGIYA mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-patch",
+        "english": "Patch",
+        "uzbek": "Yangilanish (yamoq)",
+        "definition": "Dasturiy ta'minotdagi xatoni tuzatish.",
+        "lifeExample": "Bu tushuncha amalda: STRATEGIYA mavzusida ishlatiladi.",
+        "commonMistake": "\"patch\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-vpn",
+        "english": "Vpn",
+        "uzbek": "VPN (Virtual shaxsiy tarmoq)",
+        "definition": "Internet ulanishni shifrlash texnologiyasi.",
+        "lifeExample": "Bu tushuncha amalda: STRATEGIYA mavzusida ishlatiladi.",
+        "commonMistake": "\"vpn\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-rbac",
+        "english": "Rbac",
+        "uzbek": "Rolga asoslangan kirish nazorati",
+        "definition": "Foydalanuvchilarga rol bo'yicha ruxsat berish.",
+        "lifeExample": "Bu tushuncha amalda: STRATEGIYA mavzusida ishlatiladi.",
+        "commonMistake": "\"rbac\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-incident-response",
+        "english": "Incident response",
+        "uzbek": "Hodisaga javob berish",
+        "definition": "Xavfsizlik hodisasiga tizimli javob berish jarayoni.",
+        "lifeExample": "Bu tushuncha amalda: STRATEGIYA mavzusida ishlatiladi.",
+        "commonMistake": "\"incident response\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-access-control",
+        "english": "Access control",
+        "uzbek": "Kirish nazorati",
+        "definition": "Kim nimaga kira olishini boshqarish.",
+        "lifeExample": "Bu tushuncha amalda: STRATEGIYA mavzusida ishlatiladi.",
+        "commonMistake": "\"access control\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz strategiya bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q27-1",
+        "question": "\"STRATEGIYA\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q27-1-a",
+            "text": "Policy: 6 minimal qoida",
+            "isCorrect": true
+          },
+          {
+            "id": "q27-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q27-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Policy: 6 minimal qoida. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: STRATEGIYA. Policy: 6 minimal qoida. Har qanday kompaniya uchun"
+  },
+  {
+    "id": "lesson-28",
+    "slideNumber": 28,
+    "sectionId": "section-6",
+    "title": "ARXITEKTURA",
+    "oneSentence": "Secure SDLC",
+    "simpleExplanation": "Secure SDLC\n\nXavfsiz dasturiy ta'minot hayoti sikli\n\nPlan\n\nRejalashtirish\n\nCode\n\nDasturlash\n\nBuild\n\nYig'ish\n\nTest\n\nSinash\n\nRelease\n\nChiqarish\n\nMonitor\n\nKuzatish\n\nSecurity activities:\n\n• Threat modeling\n\n• Security requirements\n\n• Risk assessment\n\nSecurity activities:\n\n• Secure coding\n\n• Code review\n\n• SAST\n\nSecurity activities:\n\n• Dependency check\n\n• SCA\n\n• Build signing\n\nSecurity activities:\n\n• DAST\n\n• Penetration test\n\n• Fuzzing\n\nSecurity activities:\n\n• Secure config\n\n• Final review\n\n• Rollback plan\n\nSecurity activities:\n\n• SIEM\n\n• Vulnerability scan\n\n• Incident response\n\nShift Left:Xavfsizlikni dastlabki bosqichlarda qo'shish. Keyinroq tuzatishdan 100x arzonroq.",
+    "terms": [
+      {
+        "id": "term-vulnerability",
+        "english": "Vulnerability",
+        "uzbek": "Zaiflik",
+        "definition": "Tizimdagi xavfsizlik kamchiligi.",
+        "lifeExample": "Bu tushuncha amalda: ARXITEKTURA mavzusida ishlatiladi.",
+        "commonMistake": "\"vulnerability\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-threat",
+        "english": "Threat",
+        "uzbek": "Tahdid",
+        "definition": "Potensial xavf yoki zarar manbayi.",
+        "lifeExample": "Bu tushuncha amalda: ARXITEKTURA mavzusida ishlatiladi.",
+        "commonMistake": "\"threat\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: ARXITEKTURA mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-siem",
+        "english": "Siem",
+        "uzbek": "SIEM",
+        "definition": "Xavfsizlik hodisalarini markazlashtirilgan monitoring.",
+        "lifeExample": "Bu tushuncha amalda: ARXITEKTURA mavzusida ishlatiladi.",
+        "commonMistake": "\"siem\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-incident-response",
+        "english": "Incident response",
+        "uzbek": "Hodisaga javob berish",
+        "definition": "Xavfsizlik hodisasiga tizimli javob berish jarayoni.",
+        "lifeExample": "Bu tushuncha amalda: ARXITEKTURA mavzusida ishlatiladi.",
+        "commonMistake": "\"incident response\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz arxitektura bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q28-1",
+        "question": "\"ARXITEKTURA\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q28-1-a",
+            "text": "Secure SDLC",
+            "isCorrect": true
+          },
+          {
+            "id": "q28-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q28-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Secure SDLC. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: ARXITEKTURA. Secure SDLC. Xavfsiz dasturiy ta'minot hayoti sikli"
+  },
+  {
+    "id": "lesson-29",
+    "slideNumber": 29,
+    "sectionId": "section-6",
+    "title": "AMALIY VAZIFA",
+    "oneSentence": "Mini-Lab: Endpoint himoyasi",
+    "simpleExplanation": "Mini-Lab: Endpoint himoyasi\n\n10-15 daqiqa\n\nVazifa\n\n/loginva/users/exportendpointlari uchun5 ta himoya chorasiyozing.\n\nEndpoint tavsifi:\n\n• /login — foydalanuvchi kirishi\n\n• /users/export — foydalanuvchilar ro'yxatini eksport\n\n• Admin huquqi talab qiladi\n\nYo'nalishlar:\n\n• MFA\n\n• Rate limiting\n\n• RBAC\n\n• Audit logs\n\n• Export approval\n\n• Encryption\n\n• Secrets management\n\n• Input validation\n\nRubric (3 band)\n\nA\n\nAniqlik (3 ball)\n\nHimoya chora to'g'ri nomlangan va maqsadi aniq\n\nB\n\nAmaliylik (3 ball)\n\nAmalda qo'llash mumkin, aniq vosita ko'rsatilgan\n\nC\n\nIzchillik (4 ball)\n\n5 ta chora bir-birini to'ldiradi, kompleks himoya\n\nJami:10 ball. 8+ = A, 6-7 = B, 4-5 = C",
+    "terms": [
+      {
+        "id": "term-encryption",
+        "english": "Encryption",
+        "uzbek": "Shifrlash",
+        "definition": "Ma'lumotlarni o'qib bo'lmaydigan shaklga o'tkazish.",
+        "lifeExample": "Bu tushuncha amalda: AMALIY VAZIFA mavzusida ishlatiladi.",
+        "commonMistake": "\"encryption\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-mfa",
+        "english": "Mfa",
+        "uzbek": "Ko'p omilli tasdiqlash",
+        "definition": "Ikki yoki undan ortiq usul bilan kirishni tasdiqlash.",
+        "lifeExample": "Bu tushuncha amalda: AMALIY VAZIFA mavzusida ishlatiladi.",
+        "commonMistake": "\"mfa\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-rbac",
+        "english": "Rbac",
+        "uzbek": "Rolga asoslangan kirish nazorati",
+        "definition": "Foydalanuvchilarga rol bo'yicha ruxsat berish.",
+        "lifeExample": "Bu tushuncha amalda: AMALIY VAZIFA mavzusida ishlatiladi.",
+        "commonMistake": "\"rbac\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-audit-log",
+        "english": "Audit log",
+        "uzbek": "Audit jurnali",
+        "definition": "Barcha harakatlarning qayd etilgan yozuvi.",
+        "lifeExample": "Bu tushuncha amalda: AMALIY VAZIFA mavzusida ishlatiladi.",
+        "commonMistake": "\"audit log\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz amaliy vazifa bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
+    "quiz": [
+      {
+        "id": "q29-1",
+        "question": "\"AMALIY VAZIFA\" mavzusining asosiy g'oyasi nima?",
+        "options": [
+          {
+            "id": "q29-1-a",
+            "text": "Mini-Lab: Endpoint himoyasi",
+            "isCorrect": true
+          },
+          {
+            "id": "q29-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q29-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "To'g'ri javob: Mini-Lab: Endpoint himoyasi. Bu mavzu barcha foydalanuvchilar uchun muhim."
+      }
+    ],
+    "oneMinuteSummary": "Xulosa: AMALIY VAZIFA. Mini-Lab: Endpoint himoyasi. 10-15 daqiqa"
+  },
+  {
+    "id": "lesson-30",
+    "slideNumber": 30,
+    "sectionId": "section-6",
+    "title": "XULOSA",
+    "oneSentence": "3 ta takeaway",
+    "simpleExplanation": "3 ta takeaway\n\n1. Tushunish\n\nCIA triada, risk formulasi, incident response — bular barcha kiberxavfsizlikning asosi\n\n2. Himoya qatlami\n\nPrevent + Detect + Correct = Defense in Depth. Bir qatlam yetarli emas\n\n3. Doimiy rivojlanish\n\nKiberxavfsizlik — bir martalik ish emas. Monitoring, yangilanish, o'qitish\n\nKeyingi qadamlar\n\nCompTIA Security+\n\nOWASP WebGoat\n\nCTF musobaqalari\n\nHome lab\n\nFoydali resurslar\n\n• OWASP Top 10 (owasp.org)\n\n• NIST Cybersecurity Framework\n\n• TryHackMe, Hack The Box\n\n• Cybrary (bepul kurslar)\n\nSertifikatlar\n\n• CompTIA Security+ (boshlang'ich)\n\n• CEH (ethical hacking)\n\n• CISSP (professional)\n\n• OSCP (texnik)\n\nSavollar?\n\nKiberxavfsizlik — bu safar. Xo'sh kelibsiz!",
     "terms": [
       {
         "id": "term-cybersecurity",
         "english": "Cybersecurity",
         "uzbek": "Kiberxavfsizlik",
-        "definition": "Kompyuter tizimlari va ma'lumotlarni himoya qilish fani va amaliyoti.",
-        "lifeExample": "Telefon ekranini parol bilan qulflash — bu eng oddiy kiberxavfsizlik chorasi.",
-        "commonMistake": "Ko'p odamlar faqat antivirus o'rnatishni kiberxavfsizlik deb o'ylaydi, lekin bu juda keng tushuncha."
-      }
-    ],
-    "realLifeScenario": "Tasavvur qiling: siz internetda do'stingizga xabar yozyapsiz. Agar kiberxavfsizlik bo'lmasa, yomon niyatli odam sizning xabaringizni o'qishi, hatto o'zgartirishi mumkin. Kiberxavfsizlik — sizning xabaringiz faqat do'stingizga yetib borishini ta'minlaydi.",
-    "quiz": [
-      {
-        "id": "q1-1",
-        "question": "Kiberxavfsizlik nima uchun kerak?",
-        "options": [
-          { "id": "q1-1-a", "text": "Faqat kompyuter viruslarini yo'q qilish uchun", "isCorrect": false },
-          { "id": "q1-1-b", "text": "Raqamli tizimlar va ma'lumotlarni himoya qilish uchun", "isCorrect": true },
-          { "id": "q1-1-c", "text": "Faqat banklar uchun kerak", "isCorrect": false }
-        ],
-        "explanation": "Kiberxavfsizlik faqat viruslar bilan kurashish emas — bu barcha raqamli tizimlar va ma'lumotlarni har xil xavflardan himoya qilishni o'z ichiga oladi."
-      }
-    ],
-    "oneMinuteSummary": "Kiberxavfsizlik — raqamli dunyodagi himoya tizimi. U kompyuterlar, telefonlar, tarmoqlar va ma'lumotlarni ruxsatsiz kirishdan saqlaydi. Har bir internet foydalanuvchisi uchun muhim."
-  },
-  {
-    "id": "lesson-02",
-    "slideNumber": 2,
-    "sectionId": "section-2",
-    "title": "Asosiy xavflar va tahdidlar",
-    "oneSentence": "Kibertahdidlar — bu tizimlar va ma'lumotlarga zarar yetkazishi mumkin bo'lgan xavflar.",
-    "simpleExplanation": "Internetda ko'plab xavflar mavjud. Viruslar, firibgarlik (phishing), parollarni buzish — bularning barchasi kibertahdidlar. Xuddi ko'chada ehtiyot bo'lganingizdek, internetda ham ehtiyot bo'lish kerak.",
-    "terms": [
-      {
-        "id": "term-threat",
-        "english": "Threat",
-        "uzbek": "Tahdid",
-        "definition": "Tizimga zarar yetkazishi mumkin bo'lgan potensial xavf.",
-        "lifeExample": "Noma'lum havolani bosish — bu potensial kibertahdid.",
-        "commonMistake": "Tahdid va hujum — bir xil narsa emas. Tahdid — potensial xavf, hujum — haqiqiy harakat."
+        "definition": "Kompyuter tizimlari va ma'lumotlarni himoya qilish.",
+        "lifeExample": "Bu tushuncha amalda: XULOSA mavzusida ishlatiladi.",
+        "commonMistake": "\"cybersecurity\" atamasini noto'g'ri tushunish keng tarqalgan xato."
       },
       {
-        "id": "term-phishing",
-        "english": "Phishing",
-        "uzbek": "Fishing (firibgarlik)",
-        "definition": "Soxta xabarlar orqali shaxsiy ma'lumotlarni o'g'irlashga urinish.",
-        "lifeExample": "Bankingizdan kelgandek ko'ringan soxta email — bu fishing hujumi.",
-        "commonMistake": "Fishing faqat email orqali bo'ladi deb o'ylash xato — SMS, ijtimoiy tarmoqlar orqali ham bo'lishi mumkin."
+        "id": "term-risk",
+        "english": "Risk",
+        "uzbek": "Xavf (risk)",
+        "definition": "Tahdidning sodir bo'lish ehtimoli va ta'siri.",
+        "lifeExample": "Bu tushuncha amalda: XULOSA mavzusida ishlatiladi.",
+        "commonMistake": "\"risk\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-cia-triad",
+        "english": "Cia triad",
+        "uzbek": "CIA uchburchagi",
+        "definition": "Maxfiylik, butunlik, mavjudlik - xavfsizlikning 3 asosi.",
+        "lifeExample": "Bu tushuncha amalda: XULOSA mavzusida ishlatiladi.",
+        "commonMistake": "\"cia triad\" atamasini noto'g'ri tushunish keng tarqalgan xato."
+      },
+      {
+        "id": "term-incident-response",
+        "english": "Incident response",
+        "uzbek": "Hodisaga javob berish",
+        "definition": "Xavfsizlik hodisasiga tizimli javob berish jarayoni.",
+        "lifeExample": "Bu tushuncha amalda: XULOSA mavzusida ishlatiladi.",
+        "commonMistake": "\"incident response\" atamasini noto'g'ri tushunish keng tarqalgan xato."
       }
     ],
-    "realLifeScenario": "Sizga 'Tabriklaymiz! Siz 1 million so'm yutdingiz!' degan xabar keldi. Havola bosilsa, parolingizni kiritish so'raladi. Bu — klassik fishing hujumi. Hech qachon shubhali havolalarga kirmang!",
+    "realLifeScenario": "Tasavvur qiling: siz xulosa bilan bog'liq vaziyatga duch keldingiz. Bu darsda o'rganilgan bilimlar sizga yordam beradi.",
     "quiz": [
       {
-        "id": "q2-1",
-        "question": "Phishing (fishing) nima?",
+        "id": "q30-1",
+        "question": "\"XULOSA\" mavzusining asosiy g'oyasi nima?",
         "options": [
-          { "id": "q2-1-a", "text": "Kompyuter virusining bir turi", "isCorrect": false },
-          { "id": "q2-1-b", "text": "Soxta xabarlar orqali ma'lumot o'g'irlashga urinish", "isCorrect": true },
-          { "id": "q2-1-c", "text": "Internetda baliq ovlash o'yini", "isCorrect": false }
+          {
+            "id": "q30-1-a",
+            "text": "3 ta takeaway",
+            "isCorrect": true
+          },
+          {
+            "id": "q30-1-b",
+            "text": "Bu mavzu kiberxavfsizlikka aloqasi yo'q",
+            "isCorrect": false
+          },
+          {
+            "id": "q30-1-c",
+            "text": "Bu faqat katta kompaniyalar uchun muhim",
+            "isCorrect": false
+          }
         ],
-        "explanation": "Fishing — bu firibgarlarning soxta xabarlar (email, SMS) orqali sizning parolingiz yoki bank ma'lumotlaringizni o'g'irlashga urinishi."
+        "explanation": "To'g'ri javob: 3 ta takeaway. Bu mavzu barcha foydalanuvchilar uchun muhim."
       }
     ],
-    "oneMinuteSummary": "Kibertahdidlar turli ko'rinishda bo'ladi: viruslar, fishing, parol buzish va boshqalar. Har doim shubhali xabarlar va havolalarga ehtiyot bo'ling. Biror narsa juda yaxshi ko'rinsa — ehtiyot bo'ling!"
+    "oneMinuteSummary": "Xulosa: XULOSA. 3 ta takeaway. 1. Tushunish"
   }
 ]

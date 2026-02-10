@@ -1,5 +1,6 @@
 import { useState, useRef, useCallback } from 'react'
 import { KeyRound, Shield, ShieldAlert, ShieldCheck, Clock, Lock, Smartphone } from 'lucide-react'
+import LabPanel from '../ui/LabPanel'
 
 export default function LoginAbuse() {
   const [attempts, setAttempts] = useState(0)
@@ -68,52 +69,46 @@ export default function LoginAbuse() {
   const progressPercent = Math.min((attempts / 100) * 100, 100)
 
   return (
-    <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-          <KeyRound size={24} className="text-red-600" />
-          Login hujumi simulyatsiyasi
-        </h1>
-        <p className="text-sm text-slate-500 mt-1">
-          Credential stuffing hujumini kuzating va himoya mexanizmlarini yoqing/o'chiring
-        </p>
-      </div>
-
+    <LabPanel
+      title="Login hujumi simulyatsiyasi"
+      icon={KeyRound}
+      description="Credential stuffing hujumini kuzating va himoya mexanizmlarini yoqing/o'chiring"
+    >
       {/* Fake login form */}
-      <div className="bg-white border border-slate-200 rounded-xl p-5">
+      <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-5 mb-6">
         <div className="max-w-sm mx-auto space-y-3">
           <div className="text-center mb-4">
-            <div className="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center mx-auto mb-2">
-              <Lock size={20} className="text-slate-500" />
+            <div className="w-12 h-12 bg-slate-700/50 rounded-full flex items-center justify-center mx-auto mb-2">
+              <Lock size={20} className="text-slate-400" />
             </div>
-            <p className="text-sm font-semibold text-slate-700">Kirish sahifasi (simulyatsiya)</p>
+            <p className="text-sm font-semibold text-slate-300">Kirish sahifasi (simulyatsiya)</p>
           </div>
           <input
             readOnly
             value="admin@company.uz"
-            className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-slate-50"
+            className="w-full px-3 py-2 text-sm border border-slate-700 rounded-lg bg-slate-800 text-slate-300"
           />
           <input
             readOnly
             value="********"
-            className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-slate-50"
+            className="w-full px-3 py-2 text-sm border border-slate-700 rounded-lg bg-slate-800 text-slate-300"
           />
-          <div className="h-2 bg-slate-200 rounded-full overflow-hidden">
+          <div className="h-2 bg-slate-700 rounded-full overflow-hidden">
             <div
               className={`h-full rounded-full transition-all duration-100 ${
-                isLockedOut || mfaBlocked ? 'bg-green-500' : attempts > 50 ? 'bg-red-500' : 'bg-amber-500'
+                isLockedOut || mfaBlocked ? 'bg-emerald-500' : attempts > 50 ? 'bg-red-500' : 'bg-amber-500'
               }`}
               style={{ width: `${progressPercent}%` }}
             />
           </div>
-          <p className="text-center text-sm font-mono text-slate-600">
+          <p className="text-center text-sm font-mono text-slate-400">
             Urinishlar: {attempts} / 100
           </p>
         </div>
       </div>
 
       {/* Controls */}
-      <div className="flex gap-3 flex-wrap">
+      <div className="flex gap-3 flex-wrap mb-6">
         <button
           onClick={startAttack}
           disabled={isRunning || isLockedOut || mfaBlocked}
@@ -123,7 +118,7 @@ export default function LoginAbuse() {
         </button>
         <button
           onClick={reset}
-          className="px-4 py-2 bg-slate-200 text-slate-700 text-sm font-medium rounded-lg hover:bg-slate-300 transition-colors"
+          className="px-4 py-2 bg-slate-700 text-slate-300 text-sm font-medium rounded-lg hover:bg-slate-600 transition-colors"
         >
           Qaytarish
         </button>
@@ -131,39 +126,39 @@ export default function LoginAbuse() {
 
       {/* Status messages */}
       {isLockedOut && (
-        <div className="bg-green-50 border border-green-200 rounded-xl p-4 flex items-start gap-3">
-          <ShieldCheck size={20} className="text-green-500 shrink-0 mt-0.5" />
+        <div className="bg-emerald-500/10 border border-emerald-500/20 rounded-xl p-4 flex items-start gap-3 mb-6">
+          <ShieldCheck size={20} className="text-emerald-400 shrink-0 mt-0.5" />
           <div>
-            <p className="font-semibold text-green-700">Akkount bloklandi!</p>
-            <p className="text-sm text-green-600">5 ta noto'g'ri urinishdan keyin akkount vaqtincha bloklandi. Tajovuzkor kira olmaydi.</p>
+            <p className="font-semibold text-emerald-400">Akkount bloklandi!</p>
+            <p className="text-sm text-emerald-400/80">5 ta noto'g'ri urinishdan keyin akkount vaqtincha bloklandi. Tajovuzkor kira olmaydi.</p>
           </div>
         </div>
       )}
 
       {mfaBlocked && (
-        <div className="bg-green-50 border border-green-200 rounded-xl p-4 flex items-start gap-3">
-          <ShieldCheck size={20} className="text-green-500 shrink-0 mt-0.5" />
+        <div className="bg-emerald-500/10 border border-emerald-500/20 rounded-xl p-4 flex items-start gap-3 mb-6">
+          <ShieldCheck size={20} className="text-emerald-400 shrink-0 mt-0.5" />
           <div>
-            <p className="font-semibold text-green-700">MFA himoya qildi!</p>
-            <p className="text-sm text-green-600">Parolni topgan bo'lsa ham, ikkinchi omil (telefon kodi) kerak. Tajovuzkor o'ta olmaydi.</p>
+            <p className="font-semibold text-emerald-400">MFA himoya qildi!</p>
+            <p className="text-sm text-emerald-400/80">Parolni topgan bo'lsa ham, ikkinchi omil (telefon kodi) kerak. Tajovuzkor o'ta olmaydi.</p>
           </div>
         </div>
       )}
 
       {attempts >= 100 && !isLockedOut && !mfaBlocked && (
-        <div className="bg-red-50 border border-red-200 rounded-xl p-4 flex items-start gap-3">
-          <ShieldAlert size={20} className="text-red-500 shrink-0 mt-0.5" />
+        <div className="bg-red-500/10 border border-red-500/20 rounded-xl p-4 flex items-start gap-3 mb-6">
+          <ShieldAlert size={20} className="text-red-400 shrink-0 mt-0.5" />
           <div>
-            <p className="font-semibold text-red-700">Akkount buzildi!</p>
-            <p className="text-sm text-red-600">Himoya choralarisiz tajovuzkor 100 ta parolni tezda sinab, to'g'risini topdi.</p>
+            <p className="font-semibold text-red-400">Akkount buzildi!</p>
+            <p className="text-sm text-red-400/80">Himoya choralarisiz tajovuzkor 100 ta parolni tezda sinab, to'g'risini topdi.</p>
           </div>
         </div>
       )}
 
       {/* Defense toggles */}
-      <div className="bg-white border border-slate-200 rounded-xl p-5">
-        <h3 className="text-sm font-semibold text-slate-700 mb-4 flex items-center gap-2">
-          <Shield size={16} />
+      <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-5">
+        <h3 className="text-sm font-semibold text-slate-300 mb-4 flex items-center gap-2">
+          <Shield size={16} className="text-slate-400" />
           Himoya mexanizmlari
         </h3>
         <div className="space-y-4">
@@ -193,13 +188,13 @@ export default function LoginAbuse() {
                   type="checkbox"
                   checked={defenses[key]}
                   onChange={() => toggleDefense(key)}
-                  className="w-4 h-4 rounded border-slate-300 text-primary accent-primary"
+                  className="w-4 h-4 rounded border-slate-600 accent-blue-500"
                 />
               </div>
               <div className="flex-1">
                 <div className="flex items-center gap-2">
-                  <Icon size={16} className="text-slate-500" />
-                  <span className="text-sm font-medium text-slate-700">{title}</span>
+                  <Icon size={16} className="text-slate-400" />
+                  <span className="text-sm font-medium text-slate-300">{title}</span>
                 </div>
                 <p className="text-xs text-slate-500 mt-0.5">{desc}</p>
               </div>
@@ -207,6 +202,6 @@ export default function LoginAbuse() {
           ))}
         </div>
       </div>
-    </div>
+    </LabPanel>
   )
 }

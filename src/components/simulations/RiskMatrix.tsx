@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Grid3X3, CheckCircle2, XCircle } from 'lucide-react'
+import LabPanel from '../ui/LabPanel'
 
 interface RiskScenario {
   id: string
@@ -12,60 +13,60 @@ interface RiskScenario {
 const scenarios: RiskScenario[] = [
   {
     id: 'r1',
-    description: 'Xodim parolini "123456" qo\'ygan',
+    description: 'Parol siyosati: 8 ta belgidan kam parollar, MFA yo\'q, 200 ta xodim',
     correctLikelihood: 'high',
     correctImpact: 'high',
-    explanation: 'Zaif parollar eng ko\'p uchraydigan muammo va katta zararli oqibatlarga olib keladi.',
+    explanation: 'L=High (zaif parollar osongina buziladi), I=High (200 xodim ma\'lumoti xavf ostida). Kritik risk!',
   },
   {
     id: 'r2',
-    description: 'Server xonasida suv toshishi',
+    description: 'Backup strategiyasi: Har kuni tungi backup, 3-2-1 qoidasi, har hafta test',
     correctLikelihood: 'low',
-    correctImpact: 'high',
-    explanation: 'Kam uchraydi, lekin sodir bo\'lsa juda katta zarar keltiradi.',
+    correctImpact: 'low',
+    explanation: 'L=Low (yaxshi backup jarayoni bor), I=Low (tiklash imkoniyati yuqori). Past risk.',
   },
   {
     id: 'r3',
-    description: 'Xodim noto\'g\'ri emailga fayl yubordi',
-    correctLikelihood: 'medium',
-    correctImpact: 'medium',
-    explanation: 'Inson xatosi tez-tez uchraydi, ta\'siri ma\'lumot turiga bog\'liq.',
+    description: 'SQL Injection: Foydalanuvchi kiritmalari to\'g\'ridan-to\'g\'ri SQL so\'rovga qo\'shiladi',
+    correctLikelihood: 'high',
+    correctImpact: 'high',
+    explanation: 'L=High (avtomatlashtirilgan asboblar bilan osongina topiladi), I=High (to\'liq DB\'ga kirish). Kritik risk!',
   },
   {
     id: 'r4',
-    description: 'DDoS hujumi saytni to\'xtatdi',
-    correctLikelihood: 'medium',
-    correctImpact: 'high',
-    explanation: 'O\'rtacha ehtimollik, lekin biznesga katta zarar yetkazadi.',
+    description: 'Xodim o\'qitish: 95% phishing testidan o\'tgan, har 3 oyda takrorlash',
+    correctLikelihood: 'low',
+    correctImpact: 'medium',
+    explanation: 'L=Low (xodimlar yaxshi o\'qitilgan), I=Medium (xato bo\'lsa o\'rtacha zarar). Past risk.',
   },
   {
     id: 'r5',
-    description: 'USB flesh-diskda virus bor',
-    correctLikelihood: 'medium',
-    correctImpact: 'low',
-    explanation: 'Hali ham uchraydi, lekin zamonaviy antivirus ko\'pincha bloklaydi.',
+    description: 'EOL tizim: 5 yillik CRM, yangilanish yo\'q, 50,000+ mijoz ma\'lumoti, internetga ochiq',
+    correctLikelihood: 'high',
+    correctImpact: 'high',
+    explanation: 'L=High (EOL tizimlar uchun exploit\'lar ommabop), I=High (50K+ mijoz, GDPR jarima). Kritik risk!',
   },
   {
     id: 'r6',
-    description: 'Printer xatolik berdi',
-    correctLikelihood: 'high',
-    correctImpact: 'low',
-    explanation: 'Tez-tez sodir bo\'ladi, lekin xavfsizlikka deyarli ta\'sir qilmaydi.',
+    description: 'VPN bilan masofaviy ishlash: Shifrlangan tunnel, MFA yoqilgan, split tunneling o\'chiq',
+    correctLikelihood: 'low',
+    correctImpact: 'medium',
+    explanation: 'L=Low (kuchli himoya choralari bor), I=Medium (buzilsa ichki tarmoqqa kirish). Past risk.',
   },
 ]
 
 const levels = ['low', 'medium', 'high'] as const
 const levelLabels = { low: 'Past', medium: "O'rta", high: 'Yuqori' }
 const cellColors: Record<string, string> = {
-  'low-low': 'bg-green-100',
-  'low-medium': 'bg-green-200',
-  'low-high': 'bg-yellow-100',
-  'medium-low': 'bg-green-200',
-  'medium-medium': 'bg-yellow-200',
-  'medium-high': 'bg-orange-200',
-  'high-low': 'bg-yellow-100',
-  'high-medium': 'bg-orange-200',
-  'high-high': 'bg-red-200',
+  'low-low': 'bg-emerald-500/10',
+  'low-medium': 'bg-emerald-500/20',
+  'low-high': 'bg-yellow-500/10',
+  'medium-low': 'bg-emerald-500/20',
+  'medium-medium': 'bg-yellow-500/20',
+  'medium-high': 'bg-orange-500/20',
+  'high-low': 'bg-yellow-500/10',
+  'high-medium': 'bg-orange-500/20',
+  'high-high': 'bg-red-500/20',
 }
 
 type Placement = { scenarioId: string; likelihood: string; impact: string }
@@ -108,26 +109,20 @@ export default function RiskMatrix() {
   const allCorrect = placements.length === scenarios.length
 
   return (
-    <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-          <Grid3X3 size={24} className="text-amber-600" />
-          Risk matritsasi (3x3)
-        </h1>
-        <p className="text-sm text-slate-500 mt-1">
-          Har bir xavf stsenariyasini to'g'ri katakchaga sudrab tashlang
-        </p>
-      </div>
-
+    <LabPanel
+      title="Risk matritsasi (3x3)"
+      icon={Grid3X3}
+      description="Har bir xavf stsenariyasini to'g'ri katakchaga sudrab tashlang"
+    >
       {allCorrect && (
-        <div className="bg-green-50 border border-green-200 rounded-xl p-4 flex items-center gap-3">
-          <CheckCircle2 size={20} className="text-green-500" />
-          <p className="font-semibold text-green-700">Barcha stsenariyalar to'g'ri joylashtirildi!</p>
+        <div className="bg-emerald-500/10 border border-emerald-500/20 rounded-xl p-4 flex items-center gap-3 mb-6">
+          <CheckCircle2 size={20} className="text-emerald-400" />
+          <p className="font-semibold text-emerald-400">Barcha stsenariyalar to'g'ri joylashtirildi!</p>
         </div>
       )}
 
       {/* Matrix grid */}
-      <div className="bg-white border border-slate-200 rounded-xl p-5 overflow-x-auto">
+      <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-5 overflow-x-auto mb-6">
         <div className="min-w-[400px]">
           {/* Header */}
           <div className="grid grid-cols-4 gap-1 mb-1">
@@ -135,7 +130,7 @@ export default function RiskMatrix() {
               Ehtimollik ↓ / Ta'sir →
             </div>
             {levels.map(impact => (
-              <div key={impact} className="text-xs text-center font-semibold text-slate-600 p-2">
+              <div key={impact} className="text-xs text-center font-semibold text-slate-400 p-2">
                 {levelLabels[impact]}
               </div>
             ))}
@@ -144,7 +139,7 @@ export default function RiskMatrix() {
           {/* Rows */}
           {[...levels].reverse().map(likelihood => (
             <div key={likelihood} className="grid grid-cols-4 gap-1 mb-1">
-              <div className="text-xs font-semibold text-slate-600 p-2 flex items-center justify-center">
+              <div className="text-xs font-semibold text-slate-400 p-2 flex items-center justify-center">
                 {levelLabels[likelihood]}
               </div>
               {levels.map(impact => {
@@ -158,13 +153,13 @@ export default function RiskMatrix() {
                     onDragOver={e => e.preventDefault()}
                     onDrop={() => handleDrop(likelihood, impact)}
                     className={`${cellColors[cellKey]} rounded-lg p-2 min-h-[60px] border-2 border-dashed border-transparent ${
-                      dragging ? 'border-slate-300' : ''
+                      dragging ? 'border-slate-600' : ''
                     } transition-colors`}
                   >
                     {cellPlacements.map(cp => {
                       const s = scenarios.find(sc => sc.id === cp.scenarioId)
                       return s ? (
-                        <div key={s.id} className="text-xs bg-white rounded p-1 mb-1 shadow-sm border border-green-300">
+                        <div key={s.id} className="text-xs bg-slate-800 rounded p-1 mb-1 border border-emerald-500/30 text-slate-300">
                           {s.description}
                         </div>
                       ) : null
@@ -178,8 +173,8 @@ export default function RiskMatrix() {
       </div>
 
       {/* Unplaced scenarios */}
-      <div className="bg-white border border-slate-200 rounded-xl p-5">
-        <h3 className="text-sm font-semibold text-slate-700 mb-3">Stsenariyalar (sudrab tashlang):</h3>
+      <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-5 mb-6">
+        <h3 className="text-sm font-semibold text-slate-300 mb-3">Stsenariyalar (sudrab tashlang):</h3>
         <div className="grid gap-2 sm:grid-cols-2">
           {unplaced.map(s => (
             <div
@@ -188,38 +183,38 @@ export default function RiskMatrix() {
               onDragStart={() => handleDragStart(s.id)}
               className={`p-3 rounded-lg border-2 cursor-grab active:cursor-grabbing text-sm transition-all ${
                 feedback[s.id] === 'wrong'
-                  ? 'border-red-400 bg-red-50 animate-pulse'
-                  : 'border-slate-200 bg-slate-50 hover:border-primary-light'
+                  ? 'border-red-500/50 bg-red-500/10 animate-pulse text-red-400'
+                  : 'border-slate-700 bg-slate-800/50 hover:border-amber-500/40 text-slate-300'
               }`}
             >
               {s.description}
               {feedback[s.id] === 'wrong' && (
-                <p className="text-xs text-red-600 mt-1 flex items-center gap-1">
+                <p className="text-xs text-red-400 mt-1 flex items-center gap-1">
                   <XCircle size={12} /> Noto'g'ri! Qayta urinib ko'ring.
                 </p>
               )}
             </div>
           ))}
           {unplaced.length === 0 && !allCorrect && (
-            <p className="text-sm text-slate-400">Barcha stsenariyalar joylashtirilgan</p>
+            <p className="text-sm text-slate-500">Barcha stsenariyalar joylashtirilgan</p>
           )}
         </div>
       </div>
 
       {/* Explanations after completion */}
       {allCorrect && (
-        <div className="bg-white border border-slate-200 rounded-xl p-5">
-          <h3 className="text-sm font-semibold text-slate-700 mb-3">Tushuntirishlar:</h3>
+        <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-5">
+          <h3 className="text-sm font-semibold text-slate-300 mb-3">Tushuntirishlar:</h3>
           <div className="space-y-2">
             {scenarios.map(s => (
               <div key={s.id} className="text-sm">
-                <span className="font-medium text-slate-800">{s.description}:</span>{' '}
-                <span className="text-slate-600">{s.explanation}</span>
+                <span className="font-medium text-slate-300">{s.description}:</span>{' '}
+                <span className="text-slate-400">{s.explanation}</span>
               </div>
             ))}
           </div>
         </div>
       )}
-    </div>
+    </LabPanel>
   )
 }
