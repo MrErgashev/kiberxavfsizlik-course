@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { HelpCircle, CheckCircle2, XCircle } from 'lucide-react'
 import type { QuizQuestion } from '../../types/lesson'
 import { useProgress } from '../../context/ProgressContext'
+import SectionCard from '../ui/SectionCard'
 
 interface MiniQuizProps {
   questions: QuizQuestion[]
@@ -14,11 +15,10 @@ export default function MiniQuiz({ questions, lessonId }: MiniQuizProps) {
   const completed = isCompleted(lessonId)
 
   const handleAnswer = (questionId: string, optionId: string) => {
-    if (answers[questionId]) return // already answered
+    if (answers[questionId]) return
     const newAnswers = { ...answers, [questionId]: optionId }
     setAnswers(newAnswers)
 
-    // Check if all questions answered
     if (Object.keys(newAnswers).length === questions.length) {
       const correctCount = questions.filter(q => {
         const selectedId = newAnswers[q.id]
@@ -31,17 +31,18 @@ export default function MiniQuiz({ questions, lessonId }: MiniQuizProps) {
   }
 
   return (
-    <div className="bg-white border border-slate-200 rounded-xl p-5">
-      <div className="flex items-center gap-2 mb-4">
-        <HelpCircle size={18} className="text-slate-600" />
-        <h3 className="text-sm font-semibold text-slate-700 uppercase tracking-wide">Mini viktorina</h3>
-        {completed && (
-          <span className="ml-auto text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-medium">
+    <SectionCard
+      icon={HelpCircle}
+      label="Mini viktorina"
+      accentColor="blue"
+      rightAction={
+        completed ? (
+          <span className="text-xs bg-success-muted text-success px-3 py-1 rounded-full font-medium">
             Tugallandi
           </span>
-        )}
-      </div>
-
+        ) : undefined
+      }
+    >
       <div className="space-y-5">
         {questions.map((q, qi) => {
           const selectedId = answers[q.id]
@@ -49,19 +50,24 @@ export default function MiniQuiz({ questions, lessonId }: MiniQuizProps) {
 
           return (
             <div key={q.id} className="space-y-2">
-              <p className="text-sm font-medium text-slate-800">
+              <p className="text-sm font-medium text-text-primary">
                 {qi + 1}. {q.question}
               </p>
               <div className="space-y-1.5">
                 {q.options.map(opt => {
-                  let optionClass = 'border-slate-200 hover:bg-slate-50 cursor-pointer'
+                  let optionClass = 'border-glass-border hover:border-glass-border-hover hover:bg-surface-hover cursor-pointer'
+                  let iconNode = <div className="w-4 h-4 rounded-full border-2 border-glass-border-hover shrink-0" />
+
                   if (isAnswered) {
                     if (opt.isCorrect) {
-                      optionClass = 'border-green-300 bg-green-50'
+                      optionClass = 'border-success/40 bg-success-muted'
+                      iconNode = <CheckCircle2 size={16} className="text-success shrink-0" />
                     } else if (opt.id === selectedId && !opt.isCorrect) {
-                      optionClass = 'border-red-300 bg-red-50'
+                      optionClass = 'border-danger/40 bg-danger-muted animate-shake'
+                      iconNode = <XCircle size={16} className="text-danger shrink-0" />
                     } else {
-                      optionClass = 'border-slate-200 opacity-50'
+                      optionClass = 'border-glass-border opacity-40'
+                      iconNode = <div className="w-4 h-4 rounded-full border-2 border-glass-border shrink-0" />
                     }
                   }
 
@@ -70,25 +76,23 @@ export default function MiniQuiz({ questions, lessonId }: MiniQuizProps) {
                       key={opt.id}
                       onClick={() => handleAnswer(q.id, opt.id)}
                       disabled={isAnswered}
-                      className={`w-full text-left flex items-center gap-2 p-3 rounded-lg border text-sm transition-colors ${optionClass}`}
+                      className={`w-full text-left flex items-center gap-3 p-3 rounded-xl border text-sm transition-all duration-200 ${optionClass}`}
                     >
-                      {isAnswered && opt.isCorrect && <CheckCircle2 size={16} className="text-green-600 shrink-0" />}
-                      {isAnswered && opt.id === selectedId && !opt.isCorrect && <XCircle size={16} className="text-red-500 shrink-0" />}
-                      {!isAnswered && <div className="w-4 h-4 rounded-full border-2 border-slate-300 shrink-0" />}
-                      <span className="text-slate-700">{opt.text}</span>
+                      {iconNode}
+                      <span className="text-text-secondary">{opt.text}</span>
                     </button>
                   )
                 })}
               </div>
               {isAnswered && (
-                <p className="text-xs text-slate-600 bg-slate-50 p-2 rounded-lg mt-1">
+                <div className="animate-toast-in text-xs text-text-secondary bg-surface/50 border border-glass-border p-3 rounded-xl mt-1">
                   {q.explanation}
-                </p>
+                </div>
               )}
             </div>
           )
         })}
       </div>
-    </div>
+    </SectionCard>
   )
 }

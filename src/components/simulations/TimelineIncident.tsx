@@ -1,5 +1,6 @@
 import { useState, useMemo } from 'react'
 import { Timer, AlertTriangle, Shield, Eye } from 'lucide-react'
+import LabPanel from '../ui/LabPanel'
 
 interface LogEntry {
   hour: number
@@ -39,9 +40,9 @@ const ATTACK_START = 12
 const DETECTION_POINT = 48
 
 const severityColors = {
-  normal: 'bg-green-100 text-green-700 border-green-200',
-  suspicious: 'bg-yellow-100 text-yellow-700 border-yellow-200',
-  malicious: 'bg-red-100 text-red-700 border-red-200',
+  normal: 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20',
+  suspicious: 'bg-yellow-500/10 text-yellow-400 border-yellow-500/20',
+  malicious: 'bg-red-500/10 text-red-400 border-red-500/20',
 }
 
 const severityLabels = {
@@ -61,22 +62,16 @@ export default function TimelineIncident() {
   const detectionGap = currentHour >= DETECTION_POINT ? DETECTION_POINT - ATTACK_START : null
 
   return (
-    <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-          <Timer size={24} className="text-blue-600" />
-          Hodisa vaqt chizig'i
-        </h1>
-        <p className="text-sm text-slate-500 mt-1">
-          Slayerni surish orqali server loglarini ko'ring. Hujum qachon boshlangan va qachon aniqlangan?
-        </p>
-      </div>
-
+    <LabPanel
+      title="Hodisa vaqt chizig'i"
+      icon={Timer}
+      description="Slayerni surish orqali server loglarini ko'ring. Hujum qachon boshlangan va qachon aniqlangan?"
+    >
       {/* Timeline slider */}
-      <div className="bg-white border border-slate-200 rounded-xl p-5">
-        <div className="flex justify-between text-sm text-slate-500 mb-2">
+      <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-5 mb-6">
+        <div className="flex justify-between text-sm text-slate-400 mb-2">
           <span>0 soat</span>
-          <span className="font-semibold text-slate-800">Hozir: {currentHour} soat</span>
+          <span className="font-semibold text-white">Hozir: {currentHour} soat</span>
           <span>72 soat</span>
         </div>
         <div className="relative">
@@ -86,18 +81,18 @@ export default function TimelineIncident() {
             max={72}
             value={currentHour}
             onChange={e => setCurrentHour(Number(e.target.value))}
-            className="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-blue-600"
+            className="w-full h-2 rounded-lg appearance-none cursor-pointer accent-blue-500"
           />
           {/* Attack & detection markers */}
           <div className="relative h-6 mt-1">
             <div
-              className="absolute text-xs text-red-600 font-semibold"
+              className="absolute text-xs text-red-400 font-semibold"
               style={{ left: `${(ATTACK_START / 72) * 100}%`, transform: 'translateX(-50%)' }}
             >
               <AlertTriangle size={12} className="inline" /> Hujum
             </div>
             <div
-              className="absolute text-xs text-blue-600 font-semibold"
+              className="absolute text-xs text-blue-400 font-semibold"
               style={{ left: `${(DETECTION_POINT / 72) * 100}%`, transform: 'translateX(-50%)' }}
             >
               <Eye size={12} className="inline" /> Aniqlash
@@ -108,11 +103,11 @@ export default function TimelineIncident() {
 
       {/* Detection gap alert */}
       {detectionGap !== null && (
-        <div className="bg-red-50 border border-red-200 rounded-xl p-4 flex items-start gap-3">
-          <AlertTriangle size={20} className="text-red-500 shrink-0 mt-0.5" />
+        <div className="bg-red-500/10 border border-red-500/20 rounded-xl p-4 flex items-start gap-3 mb-6">
+          <AlertTriangle size={20} className="text-red-400 shrink-0 mt-0.5" />
           <div>
-            <p className="font-semibold text-red-700">Aniqlash oralig'i: {detectionGap} soat!</p>
-            <p className="text-sm text-red-600 mt-1">
+            <p className="font-semibold text-red-400">Aniqlash oralig'i: {detectionGap} soat!</p>
+            <p className="text-sm text-red-400/80 mt-1">
               Hujum {ATTACK_START}-soatda boshlangan, lekin faqat {DETECTION_POINT}-soatda aniqlangan.
               Bu vaqt ichida tajovuzkor ma'lumotlarni o'g'irlab ulgugan.
             </p>
@@ -122,11 +117,11 @@ export default function TimelineIncident() {
 
       {/* Key insight */}
       {currentHour >= DETECTION_POINT && (
-        <div className="bg-blue-50 border border-blue-200 rounded-xl p-4 flex items-start gap-3">
-          <Shield size={20} className="text-blue-500 shrink-0 mt-0.5" />
+        <div className="bg-blue-500/10 border border-blue-500/20 rounded-xl p-4 flex items-start gap-3 mb-6">
+          <Shield size={20} className="text-blue-400 shrink-0 mt-0.5" />
           <div>
-            <p className="font-semibold text-blue-700">Xulosa</p>
-            <p className="text-sm text-blue-600 mt-1">
+            <p className="font-semibold text-blue-400">Xulosa</p>
+            <p className="text-sm text-blue-400/80 mt-1">
               Real-time monitoring va avtomatik ogohlantirish tizimlari (SIEM) aniqlash vaqtini
               soatlardan daqiqalargacha qisqartirishi mumkin. Tez aniqlash = kamroq zarar.
             </p>
@@ -141,16 +136,16 @@ export default function TimelineIncident() {
             key={i}
             className={`border rounded-lg p-3 flex items-start gap-3 text-sm ${severityColors[log.severity]}`}
           >
-            <span className="font-mono text-xs shrink-0 w-12">{log.hour}:00</span>
+            <span className="font-mono text-xs shrink-0 w-12 opacity-70">{log.hour}:00</span>
             <span className="font-semibold shrink-0 w-24">{log.source}</span>
             <span className="flex-1">{log.event}</span>
             <span className="text-xs font-medium shrink-0">{severityLabels[log.severity]}</span>
           </div>
         ))}
         {visibleLogs.length === 0 && (
-          <p className="text-sm text-slate-400 text-center py-4">Slayerni surish orqali loglarni ko'ring</p>
+          <p className="text-sm text-slate-500 text-center py-4">Slayerni surish orqali loglarni ko'ring</p>
         )}
       </div>
-    </div>
+    </LabPanel>
   )
 }

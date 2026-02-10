@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Terminal, Shield, CheckCircle2, AlertTriangle } from 'lucide-react'
+import LabPanel from '../ui/LabPanel'
 
 interface Control {
   id: string
@@ -79,27 +80,21 @@ export default function MiniLab() {
   }
 
   return (
-    <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-          <Terminal size={24} className="text-green-600" />
-          Mini laboratoriya
-        </h1>
-        <p className="text-sm text-slate-500 mt-1">
-          Har bir endpoint uchun 5 ta xavfsizlik nazoratini tanlang
-        </p>
-      </div>
-
+    <LabPanel
+      title="Mini laboratoriya"
+      icon={Terminal}
+      description="Har bir endpoint uchun 5 ta xavfsizlik nazoratini tanlang"
+    >
       {/* Endpoint selector */}
-      <div className="flex gap-2">
+      <div className="flex gap-2 mb-6">
         {endpoints.map(ep => (
           <button
             key={ep.id}
             onClick={() => switchEndpoint(ep.id)}
-            className={`px-4 py-2 text-sm font-mono rounded-lg transition-colors ${
+            className={`px-4 py-2 text-sm font-mono rounded-lg transition-all ${
               activeEndpoint === ep.id
-                ? 'bg-primary text-white'
-                : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                ? 'bg-blue-500 text-white shadow-[0_0_12px_rgba(59,130,246,0.3)]'
+                : 'bg-slate-800 text-slate-400 hover:bg-slate-700'
             }`}
           >
             {ep.method} {ep.path}
@@ -108,22 +103,22 @@ export default function MiniLab() {
       </div>
 
       {/* Endpoint info */}
-      <div className="bg-slate-900 text-green-400 rounded-xl p-5 font-mono text-sm">
+      <div className="bg-[#161b22] rounded-xl p-5 font-mono text-sm mb-6">
         <p className="text-slate-500"># Endpoint ma'lumoti</p>
-        <p>$ curl -X {endpoint.method} https://api.example.uz{endpoint.path}</p>
-        <p className="text-slate-400 mt-1"># {endpoint.description}</p>
+        <p className="text-emerald-400">$ curl -X {endpoint.method} https://api.example.uz{endpoint.path}</p>
+        <p className="text-slate-500 mt-1"># {endpoint.description}</p>
         <p className="text-yellow-400 mt-2"># 5 ta xavfsizlik nazoratini tanlang:</p>
       </div>
 
       {/* Controls selection */}
-      <div className="bg-white border border-slate-200 rounded-xl p-5">
+      <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-5 mb-6">
         <div className="flex items-center justify-between mb-4">
-          <h3 className="text-sm font-semibold text-slate-700 flex items-center gap-2">
-            <Shield size={16} />
+          <h3 className="text-sm font-semibold text-slate-300 flex items-center gap-2">
+            <Shield size={16} className="text-slate-400" />
             Xavfsizlik nazorati ({selectedControls.length}/5 tanlandi)
           </h3>
           {submitted && (
-            <button onClick={handleReset} className="text-xs text-primary-light hover:underline">
+            <button onClick={handleReset} className="text-xs text-blue-400 hover:text-blue-300 transition-colors">
               Qayta urinish
             </button>
           )}
@@ -133,13 +128,13 @@ export default function MiniLab() {
           {availableControls.map(control => {
             const isSelected = selectedControls.includes(control.id)
             const isRequired = endpoint.requiredControls.includes(control.id)
-            let borderClass = 'border-slate-200'
+            let borderClass = 'border-slate-700'
             if (submitted) {
-              if (isSelected && isRequired) borderClass = 'border-green-400 bg-green-50'
-              else if (isSelected && !isRequired) borderClass = 'border-red-400 bg-red-50'
-              else if (!isSelected && isRequired) borderClass = 'border-amber-400 bg-amber-50'
+              if (isSelected && isRequired) borderClass = 'border-emerald-500/40 bg-emerald-500/10'
+              else if (isSelected && !isRequired) borderClass = 'border-red-500/40 bg-red-500/10'
+              else if (!isSelected && isRequired) borderClass = 'border-amber-500/40 bg-amber-500/10'
             } else if (isSelected) {
-              borderClass = 'border-primary-light bg-blue-50'
+              borderClass = 'border-blue-500/40 bg-blue-500/10'
             }
 
             return (
@@ -150,17 +145,17 @@ export default function MiniLab() {
                 className={`p-3 rounded-lg border-2 text-left transition-colors ${borderClass}`}
               >
                 <div className="flex items-center gap-2">
-                  {submitted && isSelected && isRequired && <CheckCircle2 size={14} className="text-green-600" />}
-                  {submitted && isSelected && !isRequired && <AlertTriangle size={14} className="text-red-500" />}
-                  {submitted && !isSelected && isRequired && <AlertTriangle size={14} className="text-amber-500" />}
-                  <span className="text-sm font-semibold text-slate-800">{control.name}</span>
+                  {submitted && isSelected && isRequired && <CheckCircle2 size={14} className="text-emerald-400" />}
+                  {submitted && isSelected && !isRequired && <AlertTriangle size={14} className="text-red-400" />}
+                  {submitted && !isSelected && isRequired && <AlertTriangle size={14} className="text-amber-400" />}
+                  <span className="text-sm font-semibold text-slate-300">{control.name}</span>
                 </div>
                 <p className="text-xs text-slate-500 mt-0.5">{control.description}</p>
                 {submitted && !isSelected && isRequired && (
-                  <p className="text-xs text-amber-600 mt-1">Bu kerak edi!</p>
+                  <p className="text-xs text-amber-400 mt-1">Bu kerak edi!</p>
                 )}
                 {submitted && isSelected && !isRequired && (
-                  <p className="text-xs text-red-600 mt-1">Bu endpoint uchun shart emas</p>
+                  <p className="text-xs text-red-400 mt-1">Bu endpoint uchun shart emas</p>
                 )}
               </button>
             )
@@ -170,7 +165,7 @@ export default function MiniLab() {
         {!submitted && selectedControls.length === 5 && (
           <button
             onClick={handleSubmit}
-            className="mt-4 w-full py-2 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary-dark transition-colors"
+            className="mt-4 w-full py-2 bg-blue-500 text-white text-sm font-medium rounded-lg hover:bg-blue-600 shadow-[0_0_16px_rgba(59,130,246,0.3)] transition-all"
           >
             Tekshirish
           </button>
@@ -179,23 +174,23 @@ export default function MiniLab() {
 
       {/* Results */}
       {submitted && (
-        <div className="bg-white border border-slate-200 rounded-xl p-5">
-          <h3 className="text-sm font-semibold text-slate-700 mb-3">Natija:</h3>
+        <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-5">
+          <h3 className="text-sm font-semibold text-slate-300 mb-3">Natija:</h3>
           {(() => {
             const { correct, wrong, total } = getScore()
             const score = Math.round((correct / total) * 100)
             return (
               <div className="space-y-2">
                 <div className="flex items-center gap-3">
-                  <div className="w-full h-3 bg-slate-200 rounded-full overflow-hidden">
+                  <div className="w-full h-3 bg-slate-700 rounded-full overflow-hidden">
                     <div
-                      className={`h-full rounded-full ${score >= 80 ? 'bg-green-500' : score >= 50 ? 'bg-amber-500' : 'bg-red-500'}`}
+                      className={`h-full rounded-full transition-all ${score >= 80 ? 'bg-emerald-500' : score >= 50 ? 'bg-amber-500' : 'bg-red-500'}`}
                       style={{ width: `${score}%` }}
                     />
                   </div>
-                  <span className="text-sm font-semibold">{score}%</span>
+                  <span className="text-sm font-semibold text-slate-300">{score}%</span>
                 </div>
-                <p className="text-sm text-slate-600">
+                <p className="text-sm text-slate-400">
                   {correct}/{total} to'g'ri nazorat tanlandi, {wrong} ta keraksiz tanlandi.
                 </p>
                 <p className="text-sm text-slate-500 mt-2">
@@ -211,6 +206,6 @@ export default function MiniLab() {
           })()}
         </div>
       )}
-    </div>
+    </LabPanel>
   )
 }

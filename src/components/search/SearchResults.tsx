@@ -2,6 +2,8 @@ import { useSearchParams, Link } from 'react-router-dom'
 import { useMemo } from 'react'
 import { Search, BookOpen, FileText } from 'lucide-react'
 import { fuse } from '../../lib/search'
+import PageHeader from '../ui/PageHeader'
+import IconBadge from '../ui/IconBadge'
 
 export default function SearchResults() {
   const [searchParams] = useSearchParams()
@@ -14,18 +16,15 @@ export default function SearchResults() {
 
   return (
     <div className="space-y-6">
-      <div>
-        <div className="flex items-center gap-2 mb-1">
-          <Search size={24} className="text-primary" />
-          <h1 className="text-2xl font-bold text-slate-900">Qidiruv natijalari</h1>
-        </div>
-        <p className="text-sm text-slate-500">
-          "{query}" uchun {results.length} ta natija topildi
-        </p>
-      </div>
+      <PageHeader
+        icon={Search}
+        iconColor="blue"
+        title="Qidiruv natijalari"
+        subtitle={`"${query}" uchun ${results.length} ta natija topildi`}
+      />
 
       {results.length === 0 && query.trim() && (
-        <p className="text-slate-500 text-center py-8">Hech narsa topilmadi. Boshqa so'z bilan qidirib ko'ring.</p>
+        <p className="text-text-muted text-center py-8">Hech narsa topilmadi. Boshqa so'z bilan qidirib ko'ring.</p>
       )}
 
       <div className="space-y-3">
@@ -33,19 +32,22 @@ export default function SearchResults() {
           <Link
             key={`${item.type}-${item.id}`}
             to={item.type === 'lesson' ? `/lesson/${item.id}` : '/glossary'}
-            className="block bg-white border border-slate-200 rounded-lg p-4 hover:border-primary-light transition-colors"
+            className="block bg-glass-bg border border-glass-border rounded-2xl p-4 transition-all duration-200 hover:border-glass-border-hover hover:-translate-y-0.5 hover:shadow-[0_12px_40px_rgba(0,0,0,0.14)]"
           >
-            <div className="flex items-center gap-2 mb-1">
-              {item.type === 'lesson'
-                ? <FileText size={14} className="text-primary-light" />
-                : <BookOpen size={14} className="text-green-600" />
-              }
-              <span className="text-xs font-medium text-slate-500 uppercase">
-                {item.type === 'lesson' ? 'Dars' : 'Lug\'at'}
-              </span>
+            <div className="flex items-center gap-3">
+              <IconBadge
+                icon={item.type === 'lesson' ? FileText : BookOpen}
+                size="sm"
+                color={item.type === 'lesson' ? 'blue' : 'green'}
+              />
+              <div className="flex-1 min-w-0">
+                <span className="text-xs font-medium text-text-muted uppercase tracking-wide">
+                  {item.type === 'lesson' ? 'Dars' : 'Lug\'at'}
+                </span>
+                <h3 className="font-semibold text-text-primary">{item.title}</h3>
+                <p className="text-sm text-text-secondary mt-1 line-clamp-2">{item.content}</p>
+              </div>
             </div>
-            <h3 className="font-semibold text-slate-800">{item.title}</h3>
-            <p className="text-sm text-slate-500 mt-1 line-clamp-2">{item.content}</p>
           </Link>
         ))}
       </div>
