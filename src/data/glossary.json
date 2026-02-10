@@ -1,0 +1,29 @@
+[
+  {
+    "id": "glossary-cybersecurity",
+    "term": "Cybersecurity",
+    "uzbekDefinition": "Kompyuter tizimlari, tarmoqlar va ma'lumotlarni ruxsatsiz kirishdan, hujumlardan va zararlardan himoya qilish fani va amaliyoti.",
+    "analogy": "Xuddi uyingizning qulfi, devorlar va kuzatuv kameralari kabi — kiberxavfsizlik sizning raqamli mulkingizni himoya qiladi.",
+    "whenUsed": "Har qanday kompyuter tizimi, veb-sayt yoki mobil ilova yaratishda kiberxavfsizlik choralari qo'llaniladi.",
+    "pitfalls": "Kiberxavfsizlik faqat texnik muammo emas — inson omili ham juda muhim. Eng kuchli himoya ham xodim xatosi tufayli buzilishi mumkin.",
+    "relatedLessonIds": ["lesson-01"]
+  },
+  {
+    "id": "glossary-phishing",
+    "term": "Phishing",
+    "uzbekDefinition": "Soxta xabarlar (email, SMS, ijtimoiy tarmoq xabarlari) orqali foydalanuvchining shaxsiy ma'lumotlarini o'g'irlashga qaratilgan firibgarlik usuli.",
+    "analogy": "Baliqchining ilgagiga o'xshaydi — firibgar soxta 'em' (masalan, 'siz yutdingiz!') bilan sizni 'ilgakka ilintirishga' harakat qiladi.",
+    "whenUsed": "Eng ko'p tarqalgan kiberhujum turi. Har kuni millionlab fishing xabarlari yuboriladi.",
+    "pitfalls": "Fishing xabarlari tobora professional ko'rinishga ega bo'lmoqda. Hatto tajribali foydalanuvchilar ham aldanishi mumkin.",
+    "relatedLessonIds": ["lesson-02"]
+  },
+  {
+    "id": "glossary-threat",
+    "term": "Threat",
+    "uzbekDefinition": "Tizim yoki ma'lumotlarga zarar yetkazishi mumkin bo'lgan har qanday potensial xavf yoki omil.",
+    "analogy": "Ob-havo prognozidagi bo'ron ogohlantirishiga o'xshaydi — hali sodir bo'lmagan, lekin ehtiyot bo'lish kerak bo'lgan xavf.",
+    "whenUsed": "Risk tahlili va xavfsizlik rejalashtirish jarayonlarida tahdidlarni aniqlash va baholash muhim.",
+    "pitfalls": "Tahdid va zaiflik (vulnerability) farqini tushunish muhim. Tahdid — tashqi xavf, zaiflik — tizimdagi muammo.",
+    "relatedLessonIds": ["lesson-02"]
+  }
+]

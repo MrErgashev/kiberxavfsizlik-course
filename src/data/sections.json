@@ -1,0 +1,12 @@
+[
+  {
+    "id": "section-1",
+    "title": "Kirish",
+    "lessonIds": ["lesson-01"]
+  },
+  {
+    "id": "section-2",
+    "title": "Asosiy tushunchalar",
+    "lessonIds": ["lesson-02"]
+  }
+]

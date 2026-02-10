@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lesson-01",
+    "slideNumber": 1,
+    "sectionId": "section-1",
+    "title": "Kiberxavfsizlik nima?",
+    "oneSentence": "Kiberxavfsizlik — bu kompyuter tizimlari, tarmoqlar va ma'lumotlarni ruxsatsiz kirishdan himoya qilish.",
+    "simpleExplanation": "Kiberxavfsizlik — bu sizning raqamli hayotingizni himoya qilish san'ati. Xuddi uyingiz eshigini qulflaganingizdek, kiberxavfsizlik ham sizning kompyuteringiz, telefoningiz va internetdagi ma'lumotlaringizni yomon niyatli odamlardan himoya qiladi.",
+    "terms": [
+      {
+        "id": "term-cybersecurity",
+        "english": "Cybersecurity",
+        "uzbek": "Kiberxavfsizlik",
+        "definition": "Kompyuter tizimlari va ma'lumotlarni himoya qilish fani va amaliyoti.",
+        "lifeExample": "Telefon ekranini parol bilan qulflash — bu eng oddiy kiberxavfsizlik chorasi.",
+        "commonMistake": "Ko'p odamlar faqat antivirus o'rnatishni kiberxavfsizlik deb o'ylaydi, lekin bu juda keng tushuncha."
+      }
+    ],
+    "realLifeScenario": "Tasavvur qiling: siz internetda do'stingizga xabar yozyapsiz. Agar kiberxavfsizlik bo'lmasa, yomon niyatli odam sizning xabaringizni o'qishi, hatto o'zgartirishi mumkin. Kiberxavfsizlik — sizning xabaringiz faqat do'stingizga yetib borishini ta'minlaydi.",
+    "quiz": [
+      {
+        "id": "q1-1",
+        "question": "Kiberxavfsizlik nima uchun kerak?",
+        "options": [
+          { "id": "q1-1-a", "text": "Faqat kompyuter viruslarini yo'q qilish uchun", "isCorrect": false },
+          { "id": "q1-1-b", "text": "Raqamli tizimlar va ma'lumotlarni himoya qilish uchun", "isCorrect": true },
+          { "id": "q1-1-c", "text": "Faqat banklar uchun kerak", "isCorrect": false }
+        ],
+        "explanation": "Kiberxavfsizlik faqat viruslar bilan kurashish emas — bu barcha raqamli tizimlar va ma'lumotlarni har xil xavflardan himoya qilishni o'z ichiga oladi."
+      }
+    ],
+    "oneMinuteSummary": "Kiberxavfsizlik — raqamli dunyodagi himoya tizimi. U kompyuterlar, telefonlar, tarmoqlar va ma'lumotlarni ruxsatsiz kirishdan saqlaydi. Har bir internet foydalanuvchisi uchun muhim."
+  },
+  {
+    "id": "lesson-02",
+    "slideNumber": 2,
+    "sectionId": "section-2",
+    "title": "Asosiy xavflar va tahdidlar",
+    "oneSentence": "Kibertahdidlar — bu tizimlar va ma'lumotlarga zarar yetkazishi mumkin bo'lgan xavflar.",
+    "simpleExplanation": "Internetda ko'plab xavflar mavjud. Viruslar, firibgarlik (phishing), parollarni buzish — bularning barchasi kibertahdidlar. Xuddi ko'chada ehtiyot bo'lganingizdek, internetda ham ehtiyot bo'lish kerak.",
+    "terms": [
+      {
+        "id": "term-threat",
+        "english": "Threat",
+        "uzbek": "Tahdid",
+        "definition": "Tizimga zarar yetkazishi mumkin bo'lgan potensial xavf.",
+        "lifeExample": "Noma'lum havolani bosish — bu potensial kibertahdid.",
+        "commonMistake": "Tahdid va hujum — bir xil narsa emas. Tahdid — potensial xavf, hujum — haqiqiy harakat."
+      },
+      {
+        "id": "term-phishing",
+        "english": "Phishing",
+        "uzbek": "Fishing (firibgarlik)",
+        "definition": "Soxta xabarlar orqali shaxsiy ma'lumotlarni o'g'irlashga urinish.",
+        "lifeExample": "Bankingizdan kelgandek ko'ringan soxta email — bu fishing hujumi.",
+        "commonMistake": "Fishing faqat email orqali bo'ladi deb o'ylash xato — SMS, ijtimoiy tarmoqlar orqali ham bo'lishi mumkin."
+      }
+    ],
+    "realLifeScenario": "Sizga 'Tabriklaymiz! Siz 1 million so'm yutdingiz!' degan xabar keldi. Havola bosilsa, parolingizni kiritish so'raladi. Bu — klassik fishing hujumi. Hech qachon shubhali havolalarga kirmang!",
+    "quiz": [
+      {
+        "id": "q2-1",
+        "question": "Phishing (fishing) nima?",
+        "options": [
+          { "id": "q2-1-a", "text": "Kompyuter virusining bir turi", "isCorrect": false },
+          { "id": "q2-1-b", "text": "Soxta xabarlar orqali ma'lumot o'g'irlashga urinish", "isCorrect": true },
+          { "id": "q2-1-c", "text": "Internetda baliq ovlash o'yini", "isCorrect": false }
+        ],
+        "explanation": "Fishing — bu firibgarlarning soxta xabarlar (email, SMS) orqali sizning parolingiz yoki bank ma'lumotlaringizni o'g'irlashga urinishi."
+      }
+    ],
+    "oneMinuteSummary": "Kibertahdidlar turli ko'rinishda bo'ladi: viruslar, fishing, parol buzish va boshqalar. Har doim shubhali xabarlar va havolalarga ehtiyot bo'ling. Biror narsa juda yaxshi ko'rinsa — ehtiyot bo'ling!"
+  }
+]
