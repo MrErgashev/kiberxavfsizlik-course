@@ -175,7 +175,7 @@ export default function IncidentHowItHappens() {
         <div className="space-y-3">
           {attackSteps.map((step, i) => (
             <div key={i}>
-              <div className="bg-bg-surface border border-glass-border rounded-xl p-4">
+              <div className="glass rounded-xl p-4">
                 <div className="flex items-center gap-2 mb-2">
                   <div className="w-7 h-7 bg-danger/20 rounded-lg flex items-center justify-center shrink-0">
                     <span className="text-xs font-bold text-danger">{step.step}</span>
@@ -205,7 +205,7 @@ export default function IncidentHowItHappens() {
             <h2 className="text-sm font-semibold text-text-secondary uppercase tracking-wider mb-3">Terminlar</h2>
             <div className="space-y-4">
               {terms.map((t, i) => (
-                <div key={i} className="bg-bg-surface rounded-xl p-4 border border-glass-border">
+                <div key={i} className="glass rounded-xl p-4">
                   <p className="font-semibold text-text-primary">
                     <span className="font-mono text-accent">{t.en}</span>
                     {' '}({t.uz})
@@ -254,14 +254,14 @@ export default function IncidentHowItHappens() {
             <h2 className="text-sm font-semibold text-text-secondary uppercase tracking-wider mb-3">Mini viktorina</h2>
             <div className="space-y-4">
               {quizQuestions.map((qq, qi) => (
-                <div key={qi} className="bg-bg-surface rounded-xl p-4 border border-glass-border">
+                <div key={qi} className="glass rounded-xl p-4">
                   <p className="font-medium text-text-primary mb-3">{qi + 1}. {qq.q}</p>
                   <div className="space-y-2">
                     {qq.options.map((opt, ai) => {
                       const selected = answers[qi] === ai
                       const revealed = showResults[qi]
                       const isCorrect = ai === qq.correct
-                      let btnClass = 'border border-glass-border bg-bg-surface hover:border-accent/50'
+                      let btnClass = 'border border-glass-border bg-glass-bg hover:border-accent/40 hover:bg-accent-soft'
                       if (revealed && selected && isCorrect) btnClass = 'border-2 border-success bg-success/10'
                       else if (revealed && selected && !isCorrect) btnClass = 'border-2 border-danger bg-danger/10'
                       else if (revealed && isCorrect) btnClass = 'border border-success/50 bg-success/5'
@@ -279,7 +279,7 @@ export default function IncidentHowItHappens() {
                     })}
                   </div>
                   {showResults[qi] && (
-                    <div className="mt-3 p-3 bg-accent/5 border border-accent/20 rounded-lg">
+                    <div className="mt-3 p-3 glass rounded-lg">
                       <p className="text-sm text-text-secondary">{qq.explanation}</p>
                     </div>
                   )}

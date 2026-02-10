@@ -44,13 +44,13 @@ export default function GlossaryPage() {
       />
 
       {/* Alphabet filter */}
-      <div className="flex flex-wrap gap-1">
+      <div className="flex flex-wrap gap-1.5">
         <button
           onClick={() => setActiveLetter(null)}
-          className={`px-2.5 py-1 text-xs rounded-lg font-medium transition-all duration-200 ${
+          className={`px-3 py-1.5 text-xs rounded-lg font-semibold transition-all duration-300 ${
             !activeLetter
-              ? 'bg-accent text-white shadow-[0_0_12px_var(--accent-glow)]'
-              : 'bg-glass-bg border border-glass-border text-text-secondary hover:border-glass-border-hover hover:text-text-primary'
+              ? 'bg-gradient-to-r from-accent to-accent-hover text-white shadow-[0_0_16px_var(--accent-glow)]'
+              : 'glass border border-glass-border text-text-secondary hover:border-glass-border-hover hover:text-text-primary'
           }`}
         >
           Hammasi
@@ -59,10 +59,10 @@ export default function GlossaryPage() {
           <button
             key={letter}
             onClick={() => { setActiveLetter(letter === activeLetter ? null : letter); setSearch('') }}
-            className={`px-2.5 py-1 text-xs rounded-lg font-medium transition-all duration-200 ${
+            className={`px-2.5 py-1.5 text-xs rounded-lg font-semibold transition-all duration-300 ${
               activeLetter === letter
-                ? 'bg-accent text-white shadow-[0_0_12px_var(--accent-glow)]'
-                : 'bg-glass-bg border border-glass-border text-text-secondary hover:border-glass-border-hover hover:text-text-primary'
+                ? 'bg-gradient-to-r from-accent to-accent-hover text-white shadow-[0_0_16px_var(--accent-glow)]'
+                : 'glass border border-glass-border text-text-secondary hover:border-glass-border-hover hover:text-text-primary'
             }`}
           >
             {letter}
@@ -76,13 +76,16 @@ export default function GlossaryPage() {
           <p className="text-sm text-text-muted text-center py-8">Hech narsa topilmadi</p>
         )}
         {filtered.map(entry => (
-          <div key={entry.id} className="bg-glass-bg border border-glass-border rounded-2xl p-5 transition-all duration-200 hover:border-glass-border-hover hover:-translate-y-0.5">
-            <h3 className="font-mono text-lg font-bold text-accent">{entry.term}</h3>
-            <p className="text-text-secondary mt-2">{entry.uzbekDefinition}</p>
-            <div className="mt-3 grid gap-2 text-sm">
-              <p><span className="font-semibold text-text-primary">Analogiya:</span> <span className="text-text-secondary">{entry.analogy}</span></p>
-              <p><span className="font-semibold text-text-primary">Qachon ishlatiladi:</span> <span className="text-text-secondary">{entry.whenUsed}</span></p>
-              <p><span className="font-semibold text-text-primary">Ehtiyot bo'ling:</span> <span className="text-text-secondary">{entry.pitfalls}</span></p>
+          <div key={entry.id} className="glass-card glass-card-hover rounded-2xl p-5 transition-all duration-300 hover:-translate-y-0.5 relative overflow-hidden">
+            <div className="absolute inset-0 bg-gradient-to-br from-glass-highlight to-transparent rounded-2xl pointer-events-none" />
+            <div className="relative z-10">
+              <h3 className="font-mono text-lg font-bold text-accent">{entry.term}</h3>
+              <p className="text-text-secondary mt-2">{entry.uzbekDefinition}</p>
+              <div className="mt-3 grid gap-2 text-sm">
+                <p><span className="font-semibold text-text-primary">Analogiya:</span> <span className="text-text-secondary">{entry.analogy}</span></p>
+                <p><span className="font-semibold text-text-primary">Qachon ishlatiladi:</span> <span className="text-text-secondary">{entry.whenUsed}</span></p>
+                <p><span className="font-semibold text-text-primary">Ehtiyot bo'ling:</span> <span className="text-text-secondary">{entry.pitfalls}</span></p>
+              </div>
             </div>
           </div>
         ))}

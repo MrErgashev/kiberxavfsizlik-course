@@ -9,9 +9,9 @@ export default function AppLayout() {
   const location = useLocation()
 
   return (
-    <div className="flex h-screen overflow-hidden bg-bg-base">
+    <div className="flex h-screen overflow-hidden mesh-gradient">
       {/* Desktop sidebar */}
-      <aside className="hidden md:block w-72 shrink-0 border-r border-glass-border">
+      <aside className="hidden md:flex w-72 shrink-0">
         <Sidebar />
       </aside>
 
@@ -19,13 +19,13 @@ export default function AppLayout() {
       {sidebarOpen && (
         <div className="fixed inset-0 z-50 md:hidden">
           <div
-            className="absolute inset-0 bg-black/60 backdrop-blur-sm"
+            className="absolute inset-0 bg-black/50 backdrop-blur-md"
             onClick={() => setSidebarOpen(false)}
           />
-          <aside className="relative w-72 h-full">
+          <aside className="relative w-72 h-full shadow-2xl">
             <button
               onClick={() => setSidebarOpen(false)}
-              className="absolute top-3 right-3 z-10 p-1.5 rounded-lg text-text-muted hover:text-text-primary hover:bg-glass-bg transition-colors"
+              className="absolute top-4 right-4 z-10 p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-white/10 transition-all duration-200"
             >
               <X size={20} />
             </button>

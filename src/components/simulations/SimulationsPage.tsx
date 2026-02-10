@@ -51,11 +51,11 @@ const simulations: SimCard[] = [
 ]
 
 const glowColors: Record<string, string> = {
-  blue: '0 0 24px rgba(59,130,246,0.25)',
-  red: '0 0 24px rgba(239,68,68,0.25)',
-  amber: '0 0 24px rgba(245,158,11,0.25)',
-  purple: '0 0 24px rgba(168,85,247,0.25)',
-  green: '0 0 24px rgba(16,185,129,0.25)',
+  blue: '0 0 30px rgba(99,102,241,0.25), 0 8px 32px rgba(0,0,0,0.15)',
+  red: '0 0 30px rgba(248,113,113,0.25), 0 8px 32px rgba(0,0,0,0.15)',
+  amber: '0 0 30px rgba(251,191,36,0.25), 0 8px 32px rgba(0,0,0,0.15)',
+  purple: '0 0 30px rgba(192,132,252,0.25), 0 8px 32px rgba(0,0,0,0.15)',
+  green: '0 0 30px rgba(52,211,153,0.25), 0 8px 32px rgba(0,0,0,0.15)',
 }
 
 export default function SimulationsPage() {
@@ -73,14 +73,16 @@ export default function SimulationsPage() {
           <Link
             key={sim.id}
             to={`/simulations/${sim.id}`}
-            className="group bg-glass-bg border border-glass-border rounded-2xl p-5 transition-all duration-200 hover:border-glass-border-hover hover:-translate-y-1"
-            style={{ boxShadow: 'none' }}
+            className="group glass-card rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1.5 relative overflow-hidden"
             onMouseEnter={e => (e.currentTarget.style.boxShadow = glowColors[sim.color])}
-            onMouseLeave={e => (e.currentTarget.style.boxShadow = 'none')}
+            onMouseLeave={e => (e.currentTarget.style.boxShadow = '')}
           >
-            <IconBadge icon={sim.icon} size="md" color={sim.color} />
-            <h3 className="font-semibold text-lg text-text-primary mt-3">{sim.title}</h3>
-            <p className="text-sm text-text-secondary mt-1">{sim.description}</p>
+            <div className="absolute inset-0 bg-gradient-to-br from-glass-highlight to-transparent rounded-2xl pointer-events-none" />
+            <div className="relative z-10">
+              <IconBadge icon={sim.icon} size="md" color={sim.color} />
+              <h3 className="font-semibold text-lg text-text-primary mt-3 group-hover:text-accent transition-colors duration-200">{sim.title}</h3>
+              <p className="text-sm text-text-secondary mt-1">{sim.description}</p>
+            </div>
           </Link>
         ))}
       </div>

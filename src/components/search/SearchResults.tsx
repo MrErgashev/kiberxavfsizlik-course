@@ -52,8 +52,9 @@ export default function SearchResults() {
           <Link
             key={`${item.type}-${item.id}`}
             to={getLink(item.type, item.id)}
-            className="block bg-glass-bg border border-glass-border rounded-2xl p-4 transition-all duration-200 hover:border-glass-border-hover hover:-translate-y-0.5 hover:shadow-[0_12px_40px_rgba(0,0,0,0.14)]"
+            className="block relative overflow-hidden bg-glass-bg border border-glass-border rounded-2xl p-4 transition-all duration-200 hover:border-glass-border-hover hover:-translate-y-0.5 hover:shadow-[0_12px_40px_rgba(0,0,0,0.14)]"
           >
+            <div className="absolute inset-0 bg-gradient-to-r from-accent/5 via-transparent to-transparent opacity-0 hover-parent:opacity-100 transition-opacity pointer-events-none" />
             <div className="flex items-center gap-3">
               <IconBadge
                 icon={getIcon(item.type)}

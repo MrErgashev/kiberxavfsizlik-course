@@ -10,11 +10,11 @@ interface PageHeaderProps {
 
 export default function PageHeader({ icon, iconColor = 'blue', title, subtitle }: PageHeaderProps) {
   return (
-    <div className="flex items-center gap-4 mb-6">
+    <div className="flex items-center gap-4 mb-8">
       <IconBadge icon={icon} size="lg" color={iconColor} />
       <div>
         <h1 className="text-2xl font-bold text-text-primary tracking-tight">{title}</h1>
-        {subtitle && <p className="text-sm text-text-muted mt-0.5">{subtitle}</p>}
+        {subtitle && <p className="text-sm text-text-muted mt-1">{subtitle}</p>}
       </div>
     </div>
   )

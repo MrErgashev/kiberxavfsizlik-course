@@ -20,17 +20,20 @@ export default function SectionCard({
   rightAction,
 }: SectionCardProps) {
   return (
-    <div className={`bg-glass-bg border border-glass-border rounded-2xl p-5 shadow-[0_8px_32px_rgba(0,0,0,0.08)] ${className}`}>
-      <div className="flex items-center justify-between mb-4">
-        <div className="flex items-center gap-3">
-          <IconBadge icon={icon} size="sm" color={accentColor} />
-          <h3 className="text-sm font-semibold text-text-secondary uppercase tracking-wider">
-            {label}
-          </h3>
+    <div className={`glass-card rounded-2xl p-5 relative overflow-hidden ${className}`}>
+      <div className="absolute inset-0 bg-gradient-to-br from-glass-highlight to-transparent rounded-2xl pointer-events-none" />
+      <div className="relative z-10">
+        <div className="flex items-center justify-between mb-4">
+          <div className="flex items-center gap-3">
+            <IconBadge icon={icon} size="sm" color={accentColor} />
+            <h3 className="text-sm font-semibold text-text-secondary uppercase tracking-wider">
+              {label}
+            </h3>
+          </div>
+          {rightAction}
         </div>
-        {rightAction}
+        {children}
       </div>
-      {children}
     </div>
   )
 }

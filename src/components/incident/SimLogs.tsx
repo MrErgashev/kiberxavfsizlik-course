@@ -151,7 +151,7 @@ export default function SimLogs() {
               className={`text-[10px] px-2 py-0.5 rounded-full border transition-all ${
                 sliderValue >= mark
                   ? 'border-accent/50 bg-accent/10 text-accent'
-                  : 'border-glass-border bg-bg-surface text-text-muted hover:border-accent/30'
+                  : 'border-glass-border bg-glass-bg text-text-muted hover:border-accent/30'
               }`}
             >
               {mark < 2 ? `02:${String(Math.round(10 + mark * 30)).padStart(2, '0')}` : mark < 10 ? `${Math.round(2 + mark)}:00` : `+${mark}s`}
@@ -197,7 +197,7 @@ export default function SimLogs() {
                     className={`shrink-0 text-xs px-2 py-1 rounded-lg border transition-all ${
                       isSelected
                         ? 'border-warning bg-warning/20 text-warning'
-                        : 'border-glass-border bg-bg-surface text-text-muted hover:border-warning/50'
+                        : 'border-glass-border bg-glass-bg text-text-muted hover:border-warning/50'
                     }`}
                   >
                     <AlertTriangle size={12} className="inline mr-1" />
@@ -269,7 +269,7 @@ export default function SimLogs() {
         <h2 className="text-sm font-semibold text-text-secondary uppercase tracking-wider mb-3">Tavsiya etiladigan himoya choralari</h2>
         <div className="space-y-3">
           {defenses.map(d => (
-            <div key={d.id} className="bg-bg-surface border border-glass-border rounded-xl p-3 flex items-start gap-3">
+            <div key={d.id} className="glass rounded-xl p-3 flex items-start gap-3">
               <Shield size={16} className="text-accent shrink-0 mt-0.5" />
               <div>
                 <p className="font-semibold text-text-primary text-sm">{d.name}</p>

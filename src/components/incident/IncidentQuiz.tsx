@@ -344,14 +344,14 @@ export default function IncidentQuiz() {
         </h2>
         <div className="space-y-2">
           {q.options.map((opt, ai) => {
-            let btnClass = 'border border-glass-border bg-bg-surface hover:border-accent/50 cursor-pointer'
+            let btnClass = 'border border-glass-border bg-glass-bg hover:border-accent/40 hover:bg-accent-soft cursor-pointer'
             if (showExplanation) {
               if (ai === q.correct) {
                 btnClass = 'border-2 border-success bg-success/10'
               } else if (ai === selectedAnswer && ai !== q.correct) {
                 btnClass = 'border-2 border-danger bg-danger/10'
               } else {
-                btnClass = 'border border-glass-border bg-bg-surface opacity-50'
+                btnClass = 'border border-glass-border bg-glass-bg opacity-50'
               }
             } else if (selectedAnswer === ai) {
               btnClass = 'border-2 border-accent bg-accent/10'
@@ -377,7 +377,7 @@ export default function IncidentQuiz() {
 
         {/* Explanation */}
         {showExplanation && (
-          <div className="mt-4 p-4 bg-accent/5 border border-accent/20 rounded-xl">
+          <div className="mt-4 p-4 glass rounded-xl">
             <p className="text-sm text-text-secondary">
               <strong className="text-text-primary">Izoh: </strong>
               {q.explanation}
